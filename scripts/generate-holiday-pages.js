@@ -271,6 +271,10 @@ function makeFaq(item) {
   return faq.concat(holiday.faq);
 }
 
+function cardTitle(holiday, lang = 'en') {
+  return lang === 'vi' ? HOLIDAYS_VI[holiday.slug].name : `How many days until ${holiday.name}?`;
+}
+
 function cardHtml(item) {
   const { holiday, dates, occurrence, daysLeft } = item;
   const zoneAttr = holiday.scope === 'national' ? ` data-zone="${holiday.zone}"` : '';
@@ -279,7 +283,7 @@ function cardHtml(item) {
           <a class="hc-mini" href="/${holiday.slug}" data-hc-card data-dates="${dates.join(',')}" data-start-time="${holiday.startTime}" data-duration="${holiday.durationDays}"${zoneAttr}>
             <img class="hc-mini-mark" src="${holiday.visual.icon}" alt="" aria-hidden="true" width="46" height="46" loading="lazy" decoding="async">
             <span class="hc-mini-body">
-              <strong>How many days until ${escapeHtml(holiday.name)}?</strong>
+              <strong>${escapeHtml(cardTitle(holiday))}</strong>
               <span>${formatShort(occurrence.dateKey)}</span>
             </span>
             <span class="hc-mini-days" data-hc-card-days>${days}</span>
@@ -719,7 +723,7 @@ function generateHub(items, shared) {
         itemListElement: sorted.map((item, index) => ({
           '@type': 'ListItem',
           position: index + 1,
-          name: `${item.holiday.name} Countdown`,
+          name: cardTitle(item.holiday),
           url: pageUrl(item.holiday.slug),
         })),
       },
@@ -1076,14 +1080,13 @@ function vietnameseFooterHtml(slug = null) {
 
 function vietnameseCardHtml(item) {
   const { holiday, dates, occurrence, daysLeft } = item;
-  const vi = HOLIDAYS_VI[holiday.slug];
   const zoneAttr = holiday.scope === 'national' ? ` data-zone="${holiday.zone}"` : '';
   const days = occurrence.live ? UI_VI.today : dayLabelVi(daysLeft);
   return `
           <a class="hc-mini" href="${langPath(holiday.slug, 'vi')}" data-hc-card data-dates="${dates.join(',')}" data-start-time="${holiday.startTime}" data-duration="${holiday.durationDays}"${zoneAttr}>
             <img class="hc-mini-mark" src="${holiday.visual.icon}" alt="" aria-hidden="true" width="46" height="46" loading="lazy" decoding="async">
             <span class="hc-mini-body">
-              <strong>${escapeHtml(vi.name)}</strong>
+              <strong>${escapeHtml(cardTitle(holiday, 'vi'))}</strong>
               <span>${formatShortVi(occurrence.dateKey)}</span>
             </span>
             <span class="hc-mini-days" data-hc-card-days>${escapeHtml(days)}</span>
@@ -1601,7 +1604,7 @@ function generateVietnameseHub(items, shared) {
         itemListElement: sorted.map((item, index) => ({
           '@type': 'ListItem',
           position: index + 1,
-          name: `Đếm ngược ${HOLIDAYS_VI[item.holiday.slug].name}`,
+          name: cardTitle(item.holiday, 'vi'),
           url: vietnameseUrl(item.holiday.slug),
         })),
       },

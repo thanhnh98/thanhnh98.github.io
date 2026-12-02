@@ -71,6 +71,12 @@
       'Không thả túi nilon, chân hương hoặc đồ lễ xuống sông hồ. Nếu phóng sinh cá, hãy thực hiện nhẹ nhàng và bảo vệ môi trường.',
       ['Ông Công Ông Táo', '23 tháng Chạp', 'Táo Quân']
     ),
+    'solar-van-hoa-viet-nam': profile(
+      'Ngày Văn hóa Việt Nam diễn ra vào ngày 24/11 hằng năm, tôn vinh bản sắc và những giá trị văn hóa của dân tộc. Theo Nghị quyết 28/2026/QH16, đây là ngày người lao động được nghỉ làm việc và hưởng nguyên lương từ năm 2026.',
+      ['Tham quan bảo tàng, di tích hoặc không gian văn hóa tại địa phương', 'Cùng gia đình tìm hiểu một phong tục, làn điệu hoặc món ăn truyền thống', 'Tham gia hoạt động văn hóa, nghệ thuật và chia sẻ câu chuyện quê hương'],
+      'Theo dõi thông báo của từng địa điểm về giờ mở cửa, chương trình và chính sách miễn hoặc giảm phí tham quan trong dịp này.',
+      ['Ngày Văn hóa Việt Nam', '24/11', 'văn hóa dân tộc', 'Vietnam Culture Day']
+    ),
     'solar-tet-duong-lich': profile(
       'Tết Dương lịch mở đầu năm theo lịch quốc tế và là ngày nghỉ lễ chính thức tại Việt Nam. Đây là dịp nhìn lại năm cũ, đặt mục tiêu mới và tận hưởng kỳ nghỉ ngắn cùng người thân.',
       ['Viết mục tiêu thực tế cho năm mới', 'Dành thời gian nghỉ ngơi hoặc gặp gỡ bạn bè', 'Kiểm tra lịch làm việc, học tập sau kỳ nghỉ'],

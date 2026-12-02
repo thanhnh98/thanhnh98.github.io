@@ -24,9 +24,9 @@ const expectedPrepare = new Set([
   'lunar-tet-ha-nguyen', 'lunar-ong-cong-ong-tao', 'solar-black-friday',
 ]);
 
-test('all 42 events have the intended shopping classification', () => {
-  assert.equal(events.length, 42);
-  assert.equal(Object.keys(catalog.collections).length, 42);
+test('all 43 events have the intended shopping classification', () => {
+  assert.equal(events.length, 43);
+  assert.equal(Object.keys(catalog.collections).length, 43);
   for (const event of events) {
     const collection = catalog.collections[event.id];
     assert.ok(collection, `missing ${event.id}`);

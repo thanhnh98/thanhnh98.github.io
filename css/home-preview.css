@@ -70,6 +70,10 @@ body.home-preview{margin:0;padding-top:0;overflow-x:hidden;background:#fff3dc;co
 .preview-info-today #today-lunar{color:#9b4c20}
 .preview-info p{margin:4px 0 0;font:600 clamp(11px,2.8vw,13px)/1.15 Nunito,sans-serif;white-space:nowrap}
 .preview-info p strong{color:#cf091b}
+.preview-info-nearest-event{display:block;margin-top:6px;padding:5px 2px 1px;border-top:1px dashed #eacdbb;color:#a43625;text-decoration:none;font:700 clamp(11px,2.8vw,13px)/1.5 Nunito,sans-serif;overflow-wrap:anywhere}
+.preview-info-nearest-event:hover{color:#cf091b;text-decoration:underline}
+.preview-info-nearest-event:focus-visible{outline:2px solid #cf091b;outline-offset:3px;border-radius:4px}
+.preview-info-nearest-event[hidden]{display:none}
 .preview-timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;width:calc(100% - 36px);max-width:980px;margin:16px auto 0}
 .preview-timer-card{position:relative;min-width:0;height:124px;display:flex;flex-direction:column;align-items:center;overflow:hidden;padding:11px 3px 0;border:2px solid #f9d842;border-radius:15px;appearance:none;background:radial-gradient(circle at 50% 112%,#fc5b2b 0,transparent 45%),linear-gradient(125deg,#be000c,#e6000e 53%,#fa2419);box-shadow:0 4px 7px #9c230a52,inset 0 1px 7px #ff7456;color:#fff;text-align:center;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:scale .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s ease,filter .25s ease}
 .preview-timer-card:before{content:'✦';position:absolute;top:2px;left:48%;color:#ffc52d;font-size:8px;opacity:.7}

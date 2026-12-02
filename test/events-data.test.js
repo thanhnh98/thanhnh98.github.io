@@ -15,7 +15,7 @@ function loadEventsData() {
     return context.EVENTS_DATA;
 }
 
-test('event catalog contains 42 unique, classified events', () => {
+test('event catalog contains 43 unique, classified events', () => {
     const data = loadEventsData();
     const allEvents = [
         ...data.LUNAR_EVENTS,
@@ -24,10 +24,10 @@ test('event catalog contains 42 unique, classified events', () => {
     ];
 
     assert.equal(data.LUNAR_EVENTS.length, 12);
-    assert.equal(data.SOLAR_EVENTS_VIETNAM.length, 19);
+    assert.equal(data.SOLAR_EVENTS_VIETNAM.length, 20);
     assert.equal(data.SOLAR_EVENTS_INTERNATIONAL.length, 11);
-    assert.equal(allEvents.length, 42);
-    assert.equal(new Set(allEvents.map((event) => event.id)).size, 42);
+    assert.equal(allEvents.length, 43);
+    assert.equal(new Set(allEvents.map((event) => event.id)).size, 43);
 
     const labourDayEvents = data.SOLAR_EVENTS_VIETNAM
         .concat(data.SOLAR_EVENTS_INTERNATIONAL)
@@ -38,6 +38,7 @@ test('event catalog contains 42 unique, classified events', () => {
         'solar-gia-dinh-viet-nam',
         'solar-doanh-nhan-viet-nam',
         'solar-nha-giao-viet-nam',
+        'solar-van-hoa-viet-nam',
     ]) {
         assert.ok(data.SOLAR_EVENTS_VIETNAM.some((event) => event.id === id));
         assert.ok(!data.SOLAR_EVENTS_INTERNATIONAL.some((event) => event.id === id));
@@ -56,6 +57,7 @@ test('official holiday flags and descriptions are accurate', () => {
         'solar-quoc-khanh-viet-nam',
         'solar-quoc-te-lao-dong',
         'solar-tet-duong-lich',
+        'solar-van-hoa-viet-nam',
     ]);
     const remembranceDay = data.SOLAR_EVENTS_VIETNAM.find(
         (event) => event.id === 'solar-thuong-binh-liet-si',
