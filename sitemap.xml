@@ -3,7 +3,7 @@
     <!-- Homepage - Highest Priority -->
     <url>
         <loc>https://saptet.vn/</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
@@ -119,13 +119,13 @@
     </url>
     <url>
         <loc>https://saptet.vn/lich-am-hom-nay</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.95</priority>
     </url>
     <url>
         <loc>https://saptet.vn/su-kien-quan-trong.html</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
@@ -408,7 +408,7 @@
     <!-- Holiday countdown pages (EN) -->
     <url>
         <loc>https://saptet.vn/countdowns</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.7</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/countdowns"/>
@@ -417,7 +417,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/countdowns?lang=vi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.7</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/countdowns"/>
@@ -426,7 +426,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/halloween</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/halloween"/>
@@ -435,7 +435,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/sap-halloween/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/halloween"/>
@@ -444,7 +444,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/diwali</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/diwali"/>
@@ -453,7 +453,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/diwali?lang=vi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/diwali"/>
@@ -462,7 +462,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/thanksgiving</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/thanksgiving"/>
@@ -471,7 +471,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/thanksgiving?lang=vi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/thanksgiving"/>
@@ -480,7 +480,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/hanukkah</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/hanukkah"/>
@@ -489,7 +489,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/hanukkah?lang=vi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/hanukkah"/>
@@ -498,7 +498,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/christmas</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/christmas"/>
@@ -507,7 +507,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/noel.html</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/christmas"/>
@@ -516,7 +516,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/new-year</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/new-year"/>
@@ -525,7 +525,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/new-year?lang=vi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/new-year"/>
@@ -534,7 +534,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/chinese-new-year</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/chinese-new-year"/>
@@ -543,7 +543,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/chinese-new-year?lang=vi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/chinese-new-year"/>
@@ -552,7 +552,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/ramadan</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/ramadan"/>
@@ -562,7 +562,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/ramadan?lang=vi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/ramadan"/>
@@ -572,7 +572,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/ramadan?lang=ar</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/ramadan"/>
@@ -582,7 +582,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/valentines-day</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/valentines-day"/>
@@ -591,7 +591,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/valentines-day?lang=vi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/valentines-day"/>
@@ -600,7 +600,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/eid-al-fitr</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/eid-al-fitr"/>
@@ -610,7 +610,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/eid-al-fitr?lang=vi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/eid-al-fitr"/>
@@ -620,7 +620,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/eid-al-fitr?lang=ar</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/eid-al-fitr"/>
@@ -630,7 +630,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/easter</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/easter"/>
@@ -639,7 +639,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/easter?lang=vi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/easter"/>
@@ -648,7 +648,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/songkran</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/songkran"/>
@@ -657,62 +657,14 @@
     </url>
     <url>
         <loc>https://saptet.vn/songkran?lang=vi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://saptet.vn/songkran"/>
         <xhtml:link rel="alternate" hreflang="vi" href="https://saptet.vn/songkran?lang=vi"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://saptet.vn/songkran"/>
     </url>
-    <url>
-        <loc>https://saptet.vn/sap-san-sale/</loc>
-        <lastmod>2026-11-13</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.76</priority>
-    </url>
-    <url>
-        <loc>https://saptet.vn/tin-tuc/gioi-thieu-sap-cuoi-tu-mot-lan-thuong-nhau.html</loc>
-        <lastmod>2026-11-15</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
     <!-- Event detail pages -->
-    <url>
-        <loc>https://saptet.vn/su-kien/quoc-te-nam-gioi/</loc>
-        <lastmod>2026-11-17</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.72</priority>
-    </url>
-    <url>
-        <loc>https://saptet.vn/su-kien/nha-giao-viet-nam/</loc>
-        <lastmod>2026-11-17</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.72</priority>
-    </url>
-    <url>
-        <loc>https://saptet.vn/su-kien/tet-ha-nguyen/</loc>
-        <lastmod>2026-10-24</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.72</priority>
-    </url>
-    <url>
-        <loc>https://saptet.vn/su-kien/van-hoa-viet-nam/</loc>
-        <lastmod>2026-11-17</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.72</priority>
-    </url>
-    <url>
-        <loc>https://saptet.vn/su-kien/black-friday/</loc>
-        <lastmod>2026-11-17</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.72</priority>
-    </url>
-    <url>
-        <loc>https://saptet.vn/su-kien/aids-the-gioi/</loc>
-        <lastmod>2026-10-23</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.72</priority>
-    </url>
     <url>
         <loc>https://saptet.vn/su-kien/quan-doi-nhan-dan/</loc>
         <lastmod>2026-10-23</lastmod>
@@ -733,7 +685,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/su-kien/ong-cong-ong-tao/</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.72</priority>
     </url>
@@ -775,7 +727,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/su-kien/quoc-te-phu-nu/</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.72</priority>
     </url>
@@ -805,7 +757,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/su-kien/gio-to-hung-vuong/</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.72</priority>
     </url>
@@ -817,13 +769,13 @@
     </url>
     <url>
         <loc>https://saptet.vn/su-kien/giai-phong-mien-nam/</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.72</priority>
     </url>
     <url>
         <loc>https://saptet.vn/su-kien/quoc-te-lao-dong/</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.72</priority>
     </url>
@@ -835,7 +787,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/su-kien/ngay-cua-me/</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.72</priority>
     </url>
@@ -865,7 +817,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/su-kien/ngay-cua-cha/</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.72</priority>
     </url>
@@ -883,7 +835,7 @@
     </url>
     <url>
         <loc>https://saptet.vn/su-kien/that-tich/</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.72</priority>
     </url>
@@ -901,13 +853,13 @@
     </url>
     <url>
         <loc>https://saptet.vn/su-kien/quoc-khanh-viet-nam/</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.72</priority>
     </url>
     <url>
         <loc>https://saptet.vn/su-kien/tet-trung-thu/</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.72</priority>
     </url>
@@ -931,8 +883,50 @@
     </url>
     <url>
         <loc>https://saptet.vn/su-kien/phu-nu-viet-nam/</loc>
-        <lastmod>2026-11-17</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.72</priority>
+    </url>
+    <url>
+        <loc>https://saptet.vn/su-kien/tet-ha-nguyen/</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.72</priority>
+    </url>
+    <url>
+        <loc>https://saptet.vn/su-kien/quoc-te-nam-gioi/</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.72</priority>
+    </url>
+    <url>
+        <loc>https://saptet.vn/su-kien/nha-giao-viet-nam/</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.72</priority>
+    </url>
+    <url>
+        <loc>https://saptet.vn/su-kien/van-hoa-viet-nam/</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.72</priority>
+    </url>
+    <url>
+        <loc>https://saptet.vn/su-kien/black-friday/</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.72</priority>
+    </url>
+    <url>
+        <loc>https://saptet.vn/su-kien/aids-the-gioi/</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.72</priority>
+    </url>
+    <url>
+        <loc>https://saptet.vn/sap-san-sale/</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.76</priority>
     </url>
 </urlset>
