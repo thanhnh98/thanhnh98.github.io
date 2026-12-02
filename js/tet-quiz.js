@@ -89,15 +89,15 @@ class TetQuiz {
                 explanation: "Lì xì không chỉ là tiền mà còn là lời chúc may mắn, thịnh vượng và sức khỏe cho người nhận trong năm mới."
             },
             {
-                question: "Trò chơi dân gian nào phổ biến nhất trong dịp Tết?",
+                question: "Trò chơi dân gian nào có bàn chơi gồm 2 ô quan và 10 ô dân?",
                 options: [
-                    "Bầu cua tôm cá",
-                    "Đánh bài",
-                    "Cờ tướng",
+                    "Kéo co",
+                    "Nhảy dây",
+                    "Bịt mắt bắt dê",
                     "Ô ăn quan"
                 ],
-                correct: 0,
-                explanation: "Bầu cua tôm cá là trò chơi dân gian phổ biến nhất trong dịp Tết, mang lại không khí vui tươi và may mắn."
+                correct: 3,
+                explanation: "Ô ăn quan có bàn chơi gồm 2 ô quan và 10 ô dân; người chơi lần lượt rải quân và thu quân theo luật."
             },
             {
                 question: "Màu đỏ trong Tết có ý nghĩa gì?",
@@ -425,4 +425,4 @@ document.addEventListener('DOMContentLoaded', () => {
     if (document.getElementById('tet-quiz-root')) {
         tetQuiz.renderQuiz(document.getElementById('tet-quiz-root'));
     }
-}); 
+});
