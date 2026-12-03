@@ -18,7 +18,7 @@ test('homepage lists all Tet games between sharing and daily content in priority
   assert.ok(share >= 0 && games > share && today > games);
   assert.ok(oAnQuan > games && runner > oAnQuan && wordChain > runner && today > wordChain);
   assert.match(html, /id="tro-choi-tet"[^>]*data-home-section="game"/);
-  assert.equal((html.match(/data-home-game-entry/g) || []).length, 3);
+  assert.equal((html.match(/data-home-game-entry/g) || []).length, 4);
   assert.match(html, /home-game-card-art[\s\S]*horse-mascot\.webp/);
   assert.match(html, /assets\/images\/o-an-quan\/cover\.webp/);
   assert.match(html, /assets\/images\/img_word_game\.png/);
@@ -146,7 +146,7 @@ test('homepage game entries track each handoff without loading a game runtime', 
   const html = read('index.html');
   const retention = read('js/home-retention.js');
 
-  assert.equal((html.match(/data-home-game-entry/g) || []).length, 3);
+  assert.equal((html.match(/data-home-game-entry/g) || []).length, 4);
   assert.match(retention, /trackEvent\('home_game_open'/);
   assert.match(retention, /querySelectorAll\('\[data-home-game-entry\]'\)/);
   assert.match(retention, /link\.dataset\.homeGame/);

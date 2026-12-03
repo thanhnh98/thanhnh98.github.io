@@ -157,7 +157,8 @@ body[data-home-manual-ads="off"] .home-countdown-ad { display: none; }
 .home-games-all:hover { background: rgba(159, 18, 57, .08); transform: translateX(2px); }
 .home-games-all svg { width: 17px; height: 17px; }
 
-.home-games-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.25rem); }
+.home-games-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.8rem, 1.6vw, 1.1rem); }
+@media (max-width: 1050px) { .home-games-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .home-game-card {
   position: relative;
   min-width: 0;
@@ -204,6 +205,8 @@ body[data-home-manual-ads="off"] .home-countdown-ad { display: none; }
 .home-game-card-runner .home-game-card-art img { width: 88%; height: 112%; object-fit: contain; filter: drop-shadow(0 12px 14px rgba(26, 5, 20, .35)); }
 .home-game-card-word .home-game-card-art { background: linear-gradient(145deg, #fff5d2, #f0bb56); }
 .home-game-card-word .home-game-card-art img { width: 58%; height: 78%; object-fit: contain; filter: drop-shadow(0 10px 12px rgba(98, 37, 21, .25)); }
+.home-game-card-stack .home-game-card-art { background: linear-gradient(180deg, #f6a58f, #f7c08c); }
+.home-game-card-stack .home-game-card-art img { object-position: 56% 50%; }
 .home-game-card:hover .home-game-card-art img { transform: scale(1.035); }
 .home-game-card-copy { display: grid; align-content: start; gap: .34rem; padding: 1rem 1rem .65rem; }
 .home-game-card-copy small { color: #ffd45c; font-size: .65rem; font-weight: 900; letter-spacing: .09em; text-transform: uppercase; }
