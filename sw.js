@@ -1,6 +1,6 @@
 // Service Worker for Sắp Tết PWA
 // Version được tự động update bởi scripts/update-version.js khi deploy
-const CACHE_NAME = 'sap-tet-v1.0.1796110314290-a17b4a5';
+const CACHE_NAME = 'sap-tet-v1.0.1796305203745-3d1dde4';
 
 // Invalid subdomains list
 const INVALID_SUBDOMAINS = [
@@ -191,9 +191,11 @@ self.addEventListener('fetch', event => {
     (requestUrl.pathname === '/lich-am-hom-nay' || requestUrl.pathname === '/lich-am-hom-nay.html');
   const isHomeStylesheet = isSameOrigin && event.request.destination === 'style' &&
     (requestUrl.pathname === '/css/home-preview.css' || requestUrl.pathname === '/css/home-preview-desktop.css' || requestUrl.pathname === '/css/home-retention.css');
-  if (isHomePage || isLunarTodayPage || isHomeStylesheet) {
+  // The shop feed changes independently of the app shell; refresh it on every visit.
+  const isShopCatalog = isSameOrigin && requestUrl.pathname === '/data/aff/products';
+  if (isHomePage || isLunarTodayPage || isHomeStylesheet || isShopCatalog) {
     const cacheKey = isHomePage || isLunarTodayPage ? requestUrl.pathname : event.request;
-    const networkResponse = fetch(event.request, { cache: isHomePage || isLunarTodayPage ? 'no-store' : 'no-cache' });
+    const networkResponse = fetch(event.request, { cache: isHomePage || isLunarTodayPage || isShopCatalog ? 'no-store' : 'no-cache' });
     event.waitUntil(networkResponse.then(response => {
       if (response && response.status === 200 && response.type === 'basic') {
         return caches.open(CACHE_NAME)

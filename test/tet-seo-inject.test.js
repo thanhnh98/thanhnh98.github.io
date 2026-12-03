@@ -165,5 +165,6 @@ test('homepage injection refreshes both desktop and mobile preview dates before 
 
   assert.deepEqual(values(/<span id="today-date">([^<]*)<\/span>/g), [today.solarText, today.solarText]);
   assert.deepEqual(values(/<span id="today-lunar"[^>]*>([^<]*)<\/span>/g), [`(${today.lunarText})`, `(${today.lunarText})`]);
+  assert.deepEqual(values(/<span id="nearest-event-text">([^<]*)<\/span>/g), [today.nearestEvent.text, today.nearestEvent.text]);
   assert.deepEqual(values(/<span data-seo="days-until-tet">([^<]*)<\/span>/g), [String(payload.daysUntilTet), String(payload.daysUntilTet)]);
 });

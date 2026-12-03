@@ -41,6 +41,8 @@
     { id: 'solar-doanh-nhan-viet-nam', month: 10, day: 13, name: 'Ngày Doanh nhân Việt Nam', description: 'Ngày Doanh nhân Việt Nam 13/10, ghi nhận vai trò và những đóng góp của đội ngũ doanh nhân đối với đất nước.', type: 'national' },
     { id: 'solar-phu-nu-viet-nam', month: 10, day: 20, name: 'Ngày Phụ nữ Việt Nam', countdownQuery: '20/10', description: 'Ngày Phụ nữ Việt Nam 20/10, tôn vinh những đóng góp của phụ nữ Việt Nam trong gia đình và xã hội.', type: 'national' },
     { id: 'solar-nha-giao-viet-nam', month: 11, day: 20, name: 'Ngày Nhà giáo Việt Nam', countdownQuery: '20/11', description: 'Ngày Nhà giáo Việt Nam 20/11, dịp tôn vinh các nhà giáo và truyền thống hiếu học.', type: 'national' },
+    // Điều 2 Nghị quyết 28/2026/QH16: https://xaydungchinhsach.chinhphu.vn/nghi-quyet-28-2026-qh16-ve-phat-trien-van-hoa-viet-nam-119260506165532877.htm
+    { id: 'solar-van-hoa-viet-nam', month: 11, day: 24, name: 'Ngày Văn hóa Việt Nam', englishName: 'Vietnam Culture Day', description: 'Ngày Văn hóa Việt Nam 24/11, tôn vinh và gìn giữ các giá trị văn hóa dân tộc. Đây là ngày nghỉ lễ chính thức tại Việt Nam từ năm 2026.', type: 'national', isHoliday: true },
     { id: 'solar-quan-doi-nhan-dan', month: 12, day: 22, name: 'Ngày thành lập Quân đội Nhân dân Việt Nam', description: 'Kỷ niệm ngày thành lập Quân đội Nhân dân Việt Nam (22/12/1944).', type: 'national' }
   ];
 

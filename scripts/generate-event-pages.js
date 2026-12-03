@@ -247,6 +247,7 @@ function generateHub(items) {
   const modified = currentLastmod('su-kien-quan-trong.html', nextSignature);
   const html = replaceTokens(template, {
     YEAR: dateParts(items[0].occurrence.dateKey).year,
+    EVENT_COUNT: items.length,
     ASSET_VERSION: EVENTS_ASSET_VERSION,
     SIGNATURE: nextSignature,
     SCHEMA: JSON.stringify(hubSchema(items, modified), null, 2).replace(/</g, '\\u003c'),

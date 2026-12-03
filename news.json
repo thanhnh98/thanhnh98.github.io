@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "generatedAt": "2026-06-29T05:33:38.085Z",
+  "generatedAt": "2026-11-15T07:09:36.159Z",
   "items": [
     {
       "slug": "review-quat-mini-goojodoq-100-cap-gio-2026",
@@ -1076,6 +1076,36 @@
         "url": "https://saptet.vn/tin-tuc/photobooth-tet-trong-ung-dung-sap-tet.html"
       },
       "detailPage": "./tin-tuc/photobooth-tet-trong-ung-dung-sap-tet.html"
+    },
+    {
+      "id": "news-044",
+      "slug": "gioi-thieu-sap-cuoi-tu-mot-lan-thuong-nhau",
+      "title": "Sắp Cưới: từ một lần thương nhau đến ngày chung nhà",
+      "summary": "Giới thiệu Sắp Cưới: đếm ngày yêu, checklist chuẩn bị đám cưới, quản lý ngân sách, khách mời và nhật ký kỷ niệm. Khám phá ứng dụng iOS, Android cùng các công cụ miễn phí trên sapcuoi.com.",
+      "category": "technology",
+      "publishedAt": "2026-11-15T07:09:36.159Z",
+      "author": "Thanh Nguyen",
+      "tags": [
+        "sap-cuoi",
+        "ung-dung-chuan-bi-cuoi",
+        "dem-ngay-yeu",
+        "checklist-dam-cuoi",
+        "ngan-sach-cuoi"
+      ],
+      "source": {
+        "name": "Sắp Cưới",
+        "url": "https://sapcuoi.com/"
+      },
+      "links": {
+        "canonicalUrl": "https://saptet.vn/tin-tuc/gioi-thieu-sap-cuoi-tu-mot-lan-thuong-nhau.html",
+        "useAffiliate": false
+      },
+      "thumbnailUrl": "https://saptet.vn/assets/images/og/sap-cuoi.jpg",
+      "thumbnailSource": {
+        "name": "Sắp Tết / Sắp Cưới",
+        "url": "https://saptet.vn/assets/images/og/sap-cuoi.jpg"
+      },
+      "detailPage": "./tin-tuc/gioi-thieu-sap-cuoi-tu-mot-lan-thuong-nhau.html"
     }
   ]
 }

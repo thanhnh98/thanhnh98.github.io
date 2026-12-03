@@ -84,6 +84,27 @@ test('home phase covers discovery, 45-day preparation window and Tet days', () =
   assert.equal(homeRetention.getHomePhase(new Date('2027-02-13T03:00:00Z')), 'discovery');
 });
 
+test('nearest event includes Culture Day, Christmas and New Year in chronological order', () => {
+  const { getHeroToday } = require(modulePath);
+  const { EVENTS_DATA } = require('../data/events-data.js');
+  const { calculateLunarDate } = require('../js/lunar-calendar.js');
+  const cases = [
+    ['2026-11-17T09:00:00+07:00', 'Ngày Quốc tế Nam giới', 'Còn 2 ngày'],
+    ['2026-11-23T18:00:00Z', 'Ngày Văn hóa Việt Nam', 'Diễn ra hôm nay'],
+    ['2026-11-24T17:00:00Z', 'Black Friday', 'Còn 2 ngày'],
+    ['2026-12-23T09:00:00+07:00', 'Giáng Sinh', 'Còn 2 ngày'],
+    ['2026-12-25T09:00:00+07:00', 'Giáng Sinh', 'Diễn ra hôm nay'],
+    ['2026-12-26T09:00:00+07:00', 'Tết Dương lịch', 'Còn 6 ngày'],
+    ['2026-12-31T17:00:00Z', 'Tết Dương lịch', 'Diễn ra hôm nay'],
+    ['2027-01-02T09:00:00+07:00', 'Ông Công Ông Táo', 'Còn 28 ngày'],
+  ];
+  for (const [now, name, countdownText] of cases) {
+    const { nearestEvent } = getHeroToday(new Date(now), EVENTS_DATA, calculateLunarDate);
+    assert.equal(nearestEvent?.name, name, now);
+    assert.equal(nearestEvent?.countdownText, countdownText, now);
+  }
+});
+
 test('smart app platform detection covers Android, iOS, iPadOS and web', () => {
   const homeRetention = require(modulePath);
 

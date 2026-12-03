@@ -1,0 +1,328 @@
+{
+  "cases": [
+    {
+      "input": "hoá học",
+      "key": "hoá học"
+    },
+    {
+      "input": "hóa học",
+      "key": "hoá học"
+    },
+    {
+      "input": "Hoá Học",
+      "key": "hoá học"
+    },
+    {
+      "input": "hoà bình",
+      "key": "hoà bình"
+    },
+    {
+      "input": "hòa bình",
+      "key": "hoà bình"
+    },
+    {
+      "input": "bách hoá",
+      "key": "bách hoá"
+    },
+    {
+      "input": "bách hóa",
+      "key": "bách hoá"
+    },
+    {
+      "input": "khoẻ mạnh",
+      "key": "khoẻ mạnh"
+    },
+    {
+      "input": "khỏe mạnh",
+      "key": "khoẻ mạnh"
+    },
+    {
+      "input": "sức khoẻ",
+      "key": "sức khoẻ"
+    },
+    {
+      "input": "sức khỏe",
+      "key": "sức khoẻ"
+    },
+    {
+      "input": "thuỷ thủ",
+      "key": "thuỷ thủ"
+    },
+    {
+      "input": "thủy thủ",
+      "key": "thuỷ thủ"
+    },
+    {
+      "input": "thuỷ triều",
+      "key": "thuỷ triều"
+    },
+    {
+      "input": "uỷ ban",
+      "key": "uỷ ban"
+    },
+    {
+      "input": "ủy ban",
+      "key": "uỷ ban"
+    },
+    {
+      "input": "oà khóc",
+      "key": "oà khóc"
+    },
+    {
+      "input": "òa khóc",
+      "key": "oà khóc"
+    },
+    {
+      "input": "xoá bỏ",
+      "key": "xoá bỏ"
+    },
+    {
+      "input": "xóa bỏ",
+      "key": "xoá bỏ"
+    },
+    {
+      "input": "loè loẹt",
+      "key": "loè loẹt"
+    },
+    {
+      "input": "lòe loẹt",
+      "key": "loè loẹt"
+    },
+    {
+      "input": "tuỳ ý",
+      "key": "tuỳ ý"
+    },
+    {
+      "input": "tùy ý",
+      "key": "tuỳ ý"
+    },
+    {
+      "input": "đoạ đày",
+      "key": "đoạ đày"
+    },
+    {
+      "input": "đọa đày",
+      "key": "đoạ đày"
+    },
+    {
+      "input": "hoả hoạn",
+      "key": "hoả hoạn"
+    },
+    {
+      "input": "hỏa hoạn",
+      "key": "hoả hoạn"
+    },
+    {
+      "input": "luỹ tre",
+      "key": "luỹ tre"
+    },
+    {
+      "input": "lũy tre",
+      "key": "luỹ tre"
+    },
+    {
+      "input": "quý báu",
+      "key": "quí báu"
+    },
+    {
+      "input": "ác quỷ",
+      "key": "ác quỉ"
+    },
+    {
+      "input": "hoàn thành",
+      "key": "hoàn thành"
+    },
+    {
+      "input": "khoan hoà",
+      "key": "khoan hoà"
+    },
+    {
+      "input": "thuở xưa",
+      "key": "thuở xưa"
+    },
+    {
+      "input": "quả cam",
+      "key": "quả cam"
+    },
+    {
+      "input": "khuya khoắt",
+      "key": "khuya khoắt"
+    },
+    {
+      "input": "của cải",
+      "key": "của cải"
+    },
+    {
+      "input": "toàn bộ",
+      "key": "toàn bộ"
+    },
+    {
+      "input": "hoa mai",
+      "key": "hoa mai"
+    },
+    {
+      "input": "thuyền rồng",
+      "key": "thuyền rồng"
+    },
+    {
+      "input": "quyết tâm",
+      "key": "quyết tâm"
+    },
+    {
+      "input": "mùa xuân",
+      "key": "mùa xuân"
+    },
+    {
+      "input": "lí do",
+      "key": "lí do"
+    },
+    {
+      "input": "lý do",
+      "key": "lí do"
+    },
+    {
+      "input": "địa lí",
+      "key": "địa lí"
+    },
+    {
+      "input": "địa lý",
+      "key": "địa lí"
+    },
+    {
+      "input": "kĩ thuật",
+      "key": "kĩ thuật"
+    },
+    {
+      "input": "kỹ thuật",
+      "key": "kĩ thuật"
+    },
+    {
+      "input": "mĩ thuật",
+      "key": "mĩ thuật"
+    },
+    {
+      "input": "mỹ thuật",
+      "key": "mĩ thuật"
+    },
+    {
+      "input": "quí báu",
+      "key": "quí báu"
+    },
+    {
+      "input": "qui định",
+      "key": "qui định"
+    },
+    {
+      "input": "quy định",
+      "key": "qui định"
+    },
+    {
+      "input": "bác sĩ",
+      "key": "bác sĩ"
+    },
+    {
+      "input": "bác sỹ",
+      "key": "bác sĩ"
+    },
+    {
+      "input": "kì lạ",
+      "key": "kì lạ"
+    },
+    {
+      "input": "kỳ lạ",
+      "key": "kì lạ"
+    },
+    {
+      "input": "kỉ niệm",
+      "key": "kỉ niệm"
+    },
+    {
+      "input": "kỷ niệm",
+      "key": "kỉ niệm"
+    },
+    {
+      "input": "tỉ lệ",
+      "key": "tỉ lệ"
+    },
+    {
+      "input": "tỷ lệ",
+      "key": "tỉ lệ"
+    },
+    {
+      "input": "hi vọng",
+      "key": "hi vọng"
+    },
+    {
+      "input": "hy vọng",
+      "key": "hi vọng"
+    },
+    {
+      "input": "mì tôm",
+      "key": "mì tôm"
+    },
+    {
+      "input": "mỳ tôm",
+      "key": "mì tôm"
+    },
+    {
+      "input": "kiết lị",
+      "key": "kiết lị"
+    },
+    {
+      "input": "kiết lỵ",
+      "key": "kiết lị"
+    },
+    {
+      "input": "chú ý",
+      "key": "chú ý"
+    },
+    {
+      "input": "ý kiến",
+      "key": "ý kiến"
+    },
+    {
+      "input": "li ti",
+      "key": "li ti"
+    },
+    {
+      "input": "ly rượu",
+      "key": "ly rượu"
+    },
+    {
+      "input": "ti vi",
+      "key": "ti vi"
+    },
+    {
+      "input": "công ty",
+      "key": "công ty"
+    },
+    {
+      "input": "phi công",
+      "key": "phi công"
+    },
+    {
+      "input": "vị trí",
+      "key": "vị trí"
+    },
+    {
+      "input": "y tá",
+      "key": "y tá"
+    },
+    {
+      "input": "  hoà   bình ",
+      "key": "hoà bình"
+    },
+    {
+      "input": "HÒA BÌNH",
+      "key": "hoà bình"
+    },
+    {
+      "input": "hòa bình",
+      "key": "hoà bình"
+    },
+    {
+      "input": "bánh chưng",
+      "key": "bánh chưng"
+    }
+  ]
+}

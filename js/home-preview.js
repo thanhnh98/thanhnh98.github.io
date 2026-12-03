@@ -107,6 +107,14 @@
     const today = window.HomeRetention.getHeroToday(now, window.EVENTS_DATA, window.calculateLunarDate);
     document.getElementById('today-date').textContent = today.solarText;
     document.getElementById('today-lunar').textContent = today.lunarText ? '(' + today.lunarText + ')' : '(Xem lịch âm)';
+    const eventLink = document.getElementById('nearest-event-link');
+    if (eventLink) eventLink.hidden = !today.nearestEvent;
+    if (today.nearestEvent) {
+      [['nearest-event-text', 'text'], ['nearest-event-name', 'name'], ['nearest-event-countdown', 'countdownText']].forEach(([id, key]) => {
+        const element = document.getElementById(id);
+        if (element) element.textContent = today.nearestEvent[key];
+      });
+    }
   }
   syncToday();
   setInterval(syncToday, 30000);

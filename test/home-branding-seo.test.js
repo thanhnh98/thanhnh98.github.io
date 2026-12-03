@@ -46,11 +46,11 @@ test('homepage restores a full viewport mobile countdown with reserved bottom sp
   assert.match(css, /@media \(max-width:\s*768px\)[\s\S]*?\.countdown-section\s*\{[^}]*height:\s*calc\(100svh - 66px\)/);
 });
 
-test('homepage stays compact with seven focused content sections', () => {
+test('homepage stays compact with eight focused content sections', () => {
   const html = read('index.html');
   const primarySections = [...html.matchAll(/<section\b[^>]*data-home-section="[^"]+"/g)];
 
-  assert.equal(primarySections.length, 7);
+  assert.equal(primarySections.length, 8);
   assert.match(html, /data-home-section="hero"/);
   assert.match(html, /data-home-section="today"/);
   assert.match(html, /data-home-section="game"/);
@@ -61,6 +61,7 @@ test('homepage stays compact with seven focused content sections', () => {
   assert.match(html, /data-home-section="app"/);
   assert.match(html, /data-home-section="discovery"/);
   assert.match(html, /data-home-section="seo"/);
+  assert.match(html, /data-home-section="activities"/);
   assert.doesNotMatch(html, /id="calendar-grid"|id="events-carousel"|id="games-carousel"/);
   assert.doesNotMatch(html, /id="smart-app-download-fab"|id="app-download"/);
 });
@@ -250,4 +251,17 @@ test('homepage lazily loads optimized app demos and does not eagerly load html2c
   assert.equal((html.match(/class="home-phone-preview[^>]+>[\s\S]*?loading="lazy"/g) || []).length, 3);
   assert.doesNotMatch(html, /<script[^>]+src="[^"]*html2canvas/i);
   assert.match(html, /js\/home-retention\.js/);
+});
+
+test('Hoạt động cận Tết lists internal guides plus one labelled Lam Art partner card', () => {
+  const html = read('index.html');
+  const section = html.match(/<section id="hoat-dong-can-tet"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(section, 'missing #hoat-dong-can-tet');
+  for (const href of ['/don-dep-nha-cua.html', '/su-kien/ong-cong-ong-tao/', '/hoc-nau-banh-chung.html', '/chuan-bi-li-xi.html']) {
+    assert.match(section, new RegExp(`class="home-activity-card" href="${href.replace(/[.\/]/g, '\\$&')}"`));
+    assert.ok(fs.existsSync(path.join(root, href.endsWith('/') ? `${href}index.html` : href)), `${href} missing`);
+  }
+  assert.match(section, /<a href="https:\/\/lamartsaigon\.com\/vi" target="_blank" rel="noopener">Lam Art Saigon<\/a>/);
+  assert.match(section, /<figcaption>Đối tác/);
+  assert.equal((html.match(/lamartsaigon\.com/g) || []).length, 2, 'only the partner card links Lam Art');
 });
