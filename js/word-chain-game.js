@@ -3,6 +3,8 @@
 
   if (typeof document === 'undefined') return;
 
+  // Bump with every copy of api-v2 words/words_json, or browsers keep the old dictionary.
+  const DICTIONARY_VERSION = '2026-12-03';
   const $ = (id) => document.getElementById(id);
   const elements = {
     board: $('noi-chu-game'),
@@ -242,7 +244,7 @@
     elements.startButton.disabled = true;
     elements.startButton.querySelector('span').textContent = 'Đang tải từ điển…';
     try {
-      const response = await fetch('assets/files/words_json.txt', { cache: 'force-cache' });
+      const response = await fetch(`assets/files/words_json.txt?v=${DICTIONARY_VERSION}`, { cache: 'force-cache' });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const payload = await response.json();
       const state = engine.initialize(payload);

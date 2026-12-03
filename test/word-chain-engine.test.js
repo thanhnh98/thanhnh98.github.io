@@ -1,7 +1,10 @@
 const assert = require('node:assert/strict');
 const test = require('node:test');
 
-const { createWordChainEngine, normalizeDictionary } = require('../js/word-chain-engine');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const { createWordChainEngine, normalizeDictionary, spellingKey } = require('../js/word-chain-engine');
 
 function createScheduler() {
   let nextId = 1;
@@ -225,4 +228,86 @@ test('result duration is the real elapsed time for the whole game', () => {
   engine.submit('sang');
 
   assert.equal(engine.getState().result.duration, 7);
+});
+
+// Spelling: "hóa học" = "hoá học", "bác sỹ" = "bác sĩ" (same rule and fixtures as the apps).
+test('spelling keys match the fixtures shared with the Android and iOS apps', () => {
+  const file = path.join(__dirname, 'fixtures', 'word-chain-spelling.json');
+  const { cases } = JSON.parse(fs.readFileSync(file, 'utf8'));
+  assert.ok(cases.length > 50);
+  for (const { input, key } of cases) assert.equal(spellingKey(input), key, input);
+});
+
+test('keeps one spelling of a word written two ways', () => {
+  assert.deepEqual(normalizeDictionary(['hòa bình', 'hoà bình', 'bác sĩ', 'bác sỹ']), ['hòa bình', 'bác sĩ']);
+});
+
+test('a word written the other way is accepted and chains', () => {
+  const { engine, scheduler } = createTestEngine(['bách hoá', 'hóa học', 'học hành', 'hành trình']);
+  engine.start();
+  assert.equal(engine.getState().requiredToken, 'hoá');
+
+  assert.equal(engine.submit('học').ok, true);
+  assert.equal(engine.getState().chain.at(-1).phrase, 'hoá học');
+  scheduler.runBot();
+  assert.equal(engine.getState().chain.at(-1).phrase, 'học hành');
+});
+
+test('the same word in the other spelling counts as already used', () => {
+  const { engine, scheduler } = createTestEngine(['bách hoá', 'hóa học', 'học hóa', 'hoá chất', 'chất lượng']);
+  engine.start();
+  engine.submit('học');
+  scheduler.runBot();
+  assert.equal(engine.getState().chain.at(-1).phrase, 'học hóa');
+
+  const answer = engine.submit('học');
+  assert.equal(answer.reason, 'duplicate');
+});
+
+test('the hint avoids rare words while a common one fits', () => {
+  // random() = 0 would pick "xuân an" first without the rare list.
+  const { engine } = createTestEngine({
+    data: ['mùa xuân', 'xuân an', 'xuân sang', 'an lành', 'sang năm'],
+    rare: ['xuân an'],
+  });
+  engine.start();
+  assert.equal(engine.getState().requiredToken, 'xuân');
+  assert.equal(engine.useHint().suffix, 'sang');
+});
+
+test('the machine avoids rare words while a common one fits', () => {
+  const { engine, scheduler } = createTestEngine({
+    data: ['mùa xuân', 'xuân an', 'an khang', 'an lành', 'khang ninh', 'lành mạnh', 'mạnh mẽ'],
+    rare: ['an khang'],
+  });
+  engine.start();
+  assert.equal(engine.submit('an').ok, true);
+  scheduler.runBot();
+  assert.equal(engine.getState().chain.at(-1).phrase, 'an lành');
+});
+
+test('the opening is a common word when one leads on', () => {
+  const { engine } = createTestEngine({ data: ['mùa xuân', 'tết xuân', 'xuân sang', 'sang năm'], rare: ['mùa xuân'] });
+  engine.start();
+  assert.equal(engine.getState().chain[0].phrase, 'tết xuân');
+});
+
+test('a rare word is still played when no common word fits', () => {
+  const { engine, scheduler } = createTestEngine({ data: ['mùa xuân', 'xuân an', 'an lành', 'lành mạnh'], rare: ['an lành'] });
+  engine.start();
+  engine.submit('an');
+  scheduler.runBot();
+  assert.equal(engine.getState().chain.at(-1).phrase, 'an lành');
+  assert.equal(engine.getState().status, 'playerTurn');
+});
+
+test('the site dictionary is the api-v2 words_json with its rare list', () => {
+  const payload = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'assets', 'files', 'words_json.txt'), 'utf8'));
+  assert.ok(payload.data.length > 30000);
+  assert.ok(payload.rare.length > 0);
+  for (const word of ['lượng giác', 'lượng tử', 'ánh dương', 'hoá học', 'hóa học']) {
+    assert.ok(payload.data.includes(word), word);
+  }
+  const controller = fs.readFileSync(path.join(__dirname, '..', 'js', 'word-chain-game.js'), 'utf8');
+  assert.match(controller, /words_json\.txt\?v=\$\{DICTIONARY_VERSION\}/);
 });
