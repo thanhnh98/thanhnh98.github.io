@@ -12,6 +12,8 @@ class HeaderLoader {
         
         if (filename === 'lich-am-hom-nay.html' || normalizedPath === '/lich-am-hom-nay') {
             return 'lich-am-hom-nay';
+        } else if (filename === 'van-khan.html' || normalizedPath === '/van-khan') {
+            return 'van-khan';
         } else if (filename === 'mon-an-tet.html') {
             return 'mon-an-tet';
         } else if (filename === 'loi-chuc-tet.html') {

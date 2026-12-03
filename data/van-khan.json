@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "mung1-gia-tien",
+      "title": "Văn khấn mùng Một hằng tháng (gia tiên)",
+      "group": "Hằng tháng",
+      "occasion": "mung1",
+      "summary": "Đọc vào ngày mùng Một âm lịch hằng tháng, khi thắp hương ban thờ thần linh và gia tiên.",
+      "offerings": [
+        "Hương, hoa tươi",
+        "Đèn hoặc nến",
+        "Trầu cau",
+        "Mâm ngũ quả",
+        "Nước sạch, rượu hoặc trà"
+      ],
+      "paragraphs": [
+        "Nam mô A Di Đà Phật! (3 lần)",
+        "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+        "Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần.",
+        "Con kính lạy ngài Đông Trù Tư Mệnh Táo phủ Thần quân, ngài Bản gia Thổ Địa Long Mạch Tôn thần cùng các ngài Ngũ phương Ngũ thổ, Phúc đức Chính thần.",
+        "Con kính lạy các cụ Tổ khảo, Tổ tỷ, Hiển khảo, Hiển tỷ cùng hương linh nội ngoại gia tiên họ …",
+        "Tín chủ (chúng) con là: …",
+        "Ngụ tại: …",
+        "Hôm nay là ngày mùng Một tháng … năm …, nhân ngày đầu tháng, tín chủ con thành tâm sửa biện hương hoa, lễ vật, trà quả, thắp nén tâm hương dâng lên trước án.",
+        "Chúng con kính mời các ngài Thần linh cai quản trong xứ này cùng các vị Tiên linh nội ngoại gia tiên giáng về chứng giám lòng thành, thụ hưởng lễ vật.",
+        "Cúi xin các ngài phù hộ độ trì cho toàn gia chúng con trong tháng mới được bình an, mạnh khỏe, trên thuận dưới hòa, mọi việc hanh thông.",
+        "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin chứng giám.",
+        "Nam mô A Di Đà Phật! (3 lần)"
+      ],
+      "source": "Văn khấn cổ truyền dân gian, Sắp Tết biên soạn"
+    },
+    {
+      "id": "ram-gia-tien",
+      "title": "Văn khấn Rằm hằng tháng (gia tiên)",
+      "group": "Hằng tháng",
+      "occasion": "ram",
+      "summary": "Đọc vào ngày Rằm (15 âm lịch) hằng tháng, khi thắp hương ban thờ thần linh và gia tiên.",
+      "offerings": [
+        "Hương, hoa tươi",
+        "Đèn hoặc nến",
+        "Trầu cau",
+        "Mâm ngũ quả",
+        "Nước sạch, rượu hoặc trà",
+        "Xôi, chè hoặc bánh (tùy gia đình)"
+      ],
+      "paragraphs": [
+        "Nam mô A Di Đà Phật! (3 lần)",
+        "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+        "Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần.",
+        "Con kính lạy ngài Bản cảnh Thành hoàng, ngài Bản xứ Thổ Địa, ngài Bản gia Táo Quân cùng chư vị Tôn thần cai quản trong khu vực này.",
+        "Con kính lạy các cụ Tổ khảo, Tổ tỷ, Hiển khảo, Hiển tỷ, Bá thúc, Huynh đệ, Cô di, Tỷ muội cùng hương linh nội ngoại gia tiên họ …",
+        "Tín chủ (chúng) con là: …",
+        "Ngụ tại: …",
+        "Hôm nay là ngày Rằm tháng … năm …, tín chủ con thành tâm sắm lễ, hương hoa, trà quả, thắp nén tâm hương kính dâng trước án.",
+        "Chúng con kính mời các ngài Tôn thần cùng các vị Tiên linh gia tiên về chứng giám tấm lòng thành, thụ hưởng lễ vật.",
+        "Cúi xin các ngài thương xót con cháu, phù hộ độ trì cho cả gia đình chúng con được an lành, khỏe mạnh, trong ấm ngoài êm, con cháu chăm ngoan.",
+        "Chúng con lễ bạc tâm thành, cúi xin chứng giám.",
+        "Nam mô A Di Đà Phật! (3 lần)"
+      ],
+      "source": "Văn khấn cổ truyền dân gian, Sắp Tết biên soạn"
+    },
+    {
+      "id": "than-tai-tho-dia",
+      "title": "Văn khấn Thần Tài, Thổ Địa",
+      "group": "Hằng tháng",
+      "occasion": "than-tai",
+      "summary": "Đọc khi thắp hương ban thờ Thần Tài, Thổ Địa vào mùng Một, ngày Rằm hoặc ngày vía Thần Tài mùng Mười tháng Giêng.",
+      "offerings": [
+        "Hương, hoa tươi",
+        "Đèn hoặc nến",
+        "Trầu cau",
+        "Mâm ngũ quả",
+        "Rượu, nước sạch",
+        "Bánh kẹo (tùy gia đình)"
+      ],
+      "paragraphs": [
+        "Nam mô A Di Đà Phật! (3 lần)",
+        "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+        "Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần.",
+        "Con kính lạy ngài Thần Tài vị tiền, ngài Bản gia Thổ Địa Long Mạch Tôn thần cùng các ngài Ngũ phương, Ngũ thổ, Phúc đức Chính thần.",
+        "Tín chủ (chúng) con là: …",
+        "Ngụ tại: …",
+        "Hôm nay là ngày … tháng … năm …, tín chủ con thành tâm sửa biện hương hoa, trà quả, lễ vật, thắp nén tâm hương dâng lên trước án.",
+        "Chúng con kính mời ngài Thần Tài, ngài Thổ Địa giáng lâm trước án, chứng giám lòng thành, thụ hưởng lễ vật.",
+        "Cúi xin các ngài phù hộ cho gia đình chúng con được bình an, công việc làm ăn thuận lợi, giữ được chữ tín với mọi người.",
+        "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin chứng giám.",
+        "Nam mô A Di Đà Phật! (3 lần)"
+      ],
+      "source": "Văn khấn cổ truyền dân gian, Sắp Tết biên soạn"
+    },
+    {
+      "id": "gio-gia-tien",
+      "title": "Văn khấn ngày giỗ (gia tiên)",
+      "group": "Giỗ",
+      "occasion": "gio",
+      "summary": "Đọc trước ban thờ gia tiên vào ngày giỗ của người đã khuất, sau khi đã dâng mâm cỗ.",
+      "offerings": [
+        "Hương, hoa tươi",
+        "Đèn hoặc nến",
+        "Mâm cỗ mặn hoặc chay (tùy gia đình)",
+        "Trầu cau",
+        "Mâm ngũ quả",
+        "Rượu, nước, trà"
+      ],
+      "paragraphs": [
+        "Nam mô A Di Đà Phật! (3 lần)",
+        "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+        "Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần.",
+        "Con kính lạy ngài Bản gia Thổ Địa, ngài Đông Trù Tư Mệnh Táo phủ Thần quân cùng chư vị Tôn thần cai quản trong xứ này.",
+        "Con kính lạy các cụ Tổ khảo, Tổ tỷ, Hiển khảo, Hiển tỷ cùng hương linh nội ngoại gia tiên họ …",
+        "Tín chủ (chúng) con là: …",
+        "Ngụ tại: …",
+        "Hôm nay là ngày … tháng … năm …, chính ngày giỗ của …",
+        "Xót thương … mất ngày … tháng … năm …, mộ phần táng tại: …",
+        "Ngày nay gặp tiết giỗ, con cháu nhớ ơn sinh thành, nghĩa sâu như biển, ơn nặng tựa non. Chúng con thành tâm sắm sửa hương hoa, lễ vật, mâm cỗ, thắp nén tâm hương dâng lên trước án.",
+        "Chúng con kính mời hương linh … về chứng giám lòng thành, thụ hưởng lễ vật. Chúng con cũng kính mời các cụ Tổ khảo, Tổ tỷ, Bá thúc, Huynh đệ, Cô di, Tỷ muội cùng các hương linh nội ngoại gia tiên đồng về hâm hưởng.",
+        "Chúng con kính xin các ngài Tôn thần cai quản nơi đây cho phép hương linh được về cùng con cháu.",
+        "Cúi xin phù hộ độ trì cho con cháu trong gia đình được bình an, mạnh khỏe, sống hòa thuận, giữ gìn nếp nhà.",
+        "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin chứng giám.",
+        "Nam mô A Di Đà Phật! (3 lần)"
+      ],
+      "source": "Văn khấn cổ truyền dân gian, Sắp Tết biên soạn"
+    },
+    {
+      "id": "ong-cong-ong-tao",
+      "title": "Văn khấn cúng ông Công ông Táo",
+      "group": "Tết",
+      "occasion": "ong-cong-ong-tao",
+      "summary": "Đọc khi làm lễ tiễn ông Công ông Táo về trời, thường vào ngày 23 tháng Chạp.",
+      "offerings": [
+        "Hương, hoa tươi, đèn nến",
+        "Mũ ông Công ông Táo (hai mũ ông, một mũ bà)",
+        "Cá chép (cá sống thả sau lễ hoặc cá giấy)",
+        "Mâm ngũ quả, trầu cau",
+        "Mâm cơm hoặc xôi, chè (tùy gia đình)",
+        "Rượu, nước sạch"
+      ],
+      "paragraphs": [
+        "Nam mô A Di Đà Phật! (3 lần)",
+        "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+        "Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần.",
+        "Con kính lạy ngài Đông Trù Tư Mệnh Táo phủ Thần quân.",
+        "Tín chủ (chúng) con là: …",
+        "Ngụ tại: …",
+        "Hôm nay là ngày Hai mươi ba tháng Chạp năm …",
+        "Ngài là vị Thần coi việc bếp núc trong nhà, soi xét mọi việc hay dở của gia đình suốt một năm. Nhân ngày ngài về chầu Thượng đế, tín chủ con thành tâm sắm sửa hương hoa, phẩm vật, mũ áo, phương tiện kính dâng lên trước án để tiễn ngài lên đường.",
+        "Cúi xin ngài lượng thứ cho những điều sơ suất, lầm lỗi của gia đình chúng con trong năm qua, và tâu trình lên Thượng đế những điều tốt lành.",
+        "Cúi xin ngài phù hộ cho toàn gia chúng con năm mới được bình an, mạnh khỏe, trên dưới thuận hòa.",
+        "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin chứng giám.",
+        "Nam mô A Di Đà Phật! (3 lần)"
+      ],
+      "source": "Văn khấn cổ truyền dân gian, Sắp Tết biên soạn"
+    },
+    {
+      "id": "tat-nien",
+      "title": "Văn khấn tất niên (gia tiên)",
+      "group": "Tết",
+      "occasion": "tat-nien",
+      "summary": "Đọc khi cúng tất niên vào một trong những ngày cuối tháng Chạp, trước khi cả nhà ăn bữa cơm cuối năm.",
+      "offerings": [
+        "Hương, hoa tươi, đèn nến",
+        "Mâm cơm tất niên (tùy gia đình)",
+        "Bánh chưng hoặc bánh tét",
+        "Mâm ngũ quả",
+        "Trầu cau",
+        "Rượu, nước, trà"
+      ],
+      "paragraphs": [
+        "Nam mô A Di Đà Phật! (3 lần)",
+        "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+        "Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần.",
+        "Con kính lạy ngài Bản cảnh Thành hoàng, ngài Bản xứ Thổ Địa, ngài Bản gia Táo Quân cùng chư vị Tôn thần cai quản trong xứ này.",
+        "Con kính lạy các cụ Tổ khảo, Tổ tỷ, Hiển khảo, Hiển tỷ, Bá thúc, Huynh đệ, Cô di, Tỷ muội cùng hương linh nội ngoại gia tiên họ …",
+        "Tín chủ (chúng) con là: …",
+        "Ngụ tại: …",
+        "Hôm nay là ngày … tháng Chạp năm …",
+        "Năm cũ sắp qua, năm mới sắp đến. Nhân tiết cuối năm, chúng con cùng toàn gia thành tâm sắm lễ tất niên, hương hoa, phẩm vật, thắp nén tâm hương dâng lên trước án.",
+        "Chúng con kính mời các ngài Tôn thần cùng các vị Tiên linh gia tiên về chứng giám lòng thành, thụ hưởng lễ vật, và lưu lại ăn Tết cùng con cháu.",
+        "Chúng con xin tạ ơn các ngài đã che chở cho gia đình trong năm qua. Cúi xin các ngài phù hộ cho con cháu năm mới được bình an, mạnh khỏe, sum vầy, mọi việc thuận hòa.",
+        "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin chứng giám.",
+        "Nam mô A Di Đà Phật! (3 lần)"
+      ],
+      "source": "Văn khấn cổ truyền dân gian, Sắp Tết biên soạn"
+    },
+    {
+      "id": "giao-thua-ngoai-troi",
+      "title": "Văn khấn giao thừa ngoài trời",
+      "group": "Tết",
+      "occasion": "giao-thua",
+      "summary": "Đọc trước bàn lễ đặt ngoài trời (sân, hiên hoặc ban công) vào thời khắc giao thừa, để tiễn quan Hành khiển năm cũ và đón quan Hành khiển năm mới.",
+      "offerings": [
+        "Hương, hoa tươi, đèn nến",
+        "Mũ, áo quan Hành khiển (tùy gia đình)",
+        "Mâm ngũ quả",
+        "Gà luộc hoặc xôi, bánh chưng",
+        "Trầu cau",
+        "Rượu, nước sạch"
+      ],
+      "paragraphs": [
+        "Nam mô A Di Đà Phật! (3 lần)",
+        "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+        "Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần.",
+        "Con kính lạy ngài Cựu niên Đương cai … Hành khiển, … Hành binh chi thần, … Phán quan.",
+        "Con kính lạy ngài Tân niên Đương cai … Hành khiển, … Hành binh chi thần, … Phán quan.",
+        "Con kính lạy các ngài Bản cảnh Thành hoàng, Bản xứ Thổ Địa, Bản gia Táo Quân cùng chư vị Tôn thần.",
+        "Nay phút giao thừa đã tới, năm … đã qua, đón năm … sang.",
+        "Tín chủ (chúng) con là: …",
+        "Ngụ tại: …",
+        "Theo lệ cũ, mỗi năm Thiên đình cắt cử các vị Hành khiển, Phán quan cùng Hành binh chi thần bàn giao công việc nhân gian. Nhân giờ phút trừ tịch, tín chủ con thành tâm sắm sửa hương hoa, phẩm vật bày tại nơi đất sạch ngoài trời, thắp nén tâm hương kính dâng.",
+        "Chúng con kính tiễn các ngài năm cũ và kính đón các ngài năm mới, kính mời các ngài giáng lâm trước án, chứng giám lòng thành, thụ hưởng lễ vật.",
+        "Cúi xin các ngài phù hộ độ trì cho toàn gia chúng con năm mới được bình an, mạnh khỏe, trong nhà hòa thuận, xóm giềng yên vui.",
+        "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin chứng giám.",
+        "Cẩn cáo!"
+      ],
+      "source": "Văn khấn cổ truyền dân gian, Sắp Tết biên soạn"
+    },
+    {
+      "id": "giao-thua-trong-nha",
+      "title": "Văn khấn giao thừa trong nhà",
+      "group": "Tết",
+      "occasion": "giao-thua",
+      "summary": "Đọc trước ban thờ gia tiên trong nhà ngay sau lễ giao thừa ngoài trời.",
+      "offerings": [
+        "Hương, hoa tươi, đèn nến",
+        "Mâm ngũ quả",
+        "Bánh chưng hoặc bánh tét, mứt Tết",
+        "Trầu cau",
+        "Rượu, nước, trà"
+      ],
+      "paragraphs": [
+        "Nam mô A Di Đà Phật! (3 lần)",
+        "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+        "Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần.",
+        "Con kính lạy ngài Đông Trù Tư Mệnh Táo phủ Thần quân, ngài Bản gia Thổ Địa Long Mạch Tôn thần cùng các ngài Ngũ phương Ngũ thổ, Phúc đức Chính thần.",
+        "Con kính lạy các cụ Tổ khảo, Tổ tỷ, Hiển khảo, Hiển tỷ, Bá thúc, Huynh đệ, Cô di, Tỷ muội cùng hương linh nội ngoại gia tiên họ …",
+        "Nay phút giao thừa đã tới, năm … đã qua, đón năm … sang.",
+        "Tín chủ (chúng) con là: …",
+        "Ngụ tại: …",
+        "Trong giờ phút năm cũ qua, năm mới đến, chúng con cùng toàn gia thành tâm sắm sửa hương hoa, phẩm vật, thắp nén tâm hương kính dâng lên trước án.",
+        "Chúng con kính mời các ngài Tôn thần cùng các vị Tiên linh nội ngoại gia tiên về chứng giám lòng thành, thụ hưởng lễ vật, vui xuân cùng con cháu.",
+        "Cúi xin các ngài phù hộ độ trì cho toàn gia chúng con năm mới được bình an, mạnh khỏe, người già sống vui, con trẻ chăm ngoan, gia đạo hòa thuận.",
+        "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin chứng giám.",
+        "Nam mô A Di Đà Phật! (3 lần)"
+      ],
+      "source": "Văn khấn cổ truyền dân gian, Sắp Tết biên soạn"
+    },
+    {
+      "id": "mung1-tet-gia-tien",
+      "title": "Văn khấn mùng Một Tết (gia tiên)",
+      "group": "Tết",
+      "occasion": "mung1-tet",
+      "summary": "Đọc trước ban thờ gia tiên vào sáng mùng Một tháng Giêng, khi dâng lễ đầu năm.",
+      "offerings": [
+        "Hương, hoa tươi, đèn nến",
+        "Mâm cỗ ngày Tết (tùy gia đình)",
+        "Bánh chưng hoặc bánh tét",
+        "Mâm ngũ quả",
+        "Trầu cau",
+        "Rượu, nước, trà"
+      ],
+      "paragraphs": [
+        "Nam mô A Di Đà Phật! (3 lần)",
+        "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+        "Con kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần.",
+        "Con kính lạy ngài Bản cảnh Thành hoàng, ngài Bản xứ Thổ Địa, ngài Bản gia Táo Quân cùng chư vị Tôn thần cai quản trong xứ này.",
+        "Con kính lạy các cụ Tổ khảo, Tổ tỷ, Hiển khảo, Hiển tỷ, Bá thúc, Huynh đệ, Cô di, Tỷ muội cùng hương linh nội ngoại gia tiên họ …",
+        "Tín chủ (chúng) con là: …",
+        "Ngụ tại: …",
+        "Hôm nay là ngày mùng Một tháng Giêng năm …",
+        "Nhân dịp đầu xuân năm mới, chúng con cùng toàn gia thành tâm sắm sửa hương hoa, phẩm vật, mâm cỗ, thắp nén tâm hương kính dâng lên trước án, tưởng nhớ công đức tổ tiên.",
+        "Chúng con kính mời các ngài Tôn thần cùng các vị Tiên linh nội ngoại gia tiên về chứng giám lòng thành, thụ hưởng lễ vật, vui xuân cùng con cháu.",
+        "Cúi xin các ngài phù hộ độ trì cho toàn gia chúng con trong năm mới được bình an, mạnh khỏe, trên dưới thuận hòa, con cháu biết kính trên nhường dưới.",
+        "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin chứng giám.",
+        "Nam mô A Di Đà Phật! (3 lần)"
+      ],
+      "source": "Văn khấn cổ truyền dân gian, Sắp Tết biên soạn"
+    }
+  ]
+}
