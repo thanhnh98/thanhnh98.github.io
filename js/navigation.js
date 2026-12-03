@@ -21,6 +21,8 @@ class Router {
             '/o-an-quan.html': 'o-an-quan.html',
             '/ngua-phi-don-tet': 'ngua-phi-don-tet.html',
             '/ngua-phi-don-tet.html': 'ngua-phi-don-tet.html',
+            '/xep-banh-chung': 'xep-banh-chung.html',
+            '/xep-banh-chung.html': 'xep-banh-chung.html',
             // Trang tải app cũ đã gộp vào trang giới thiệu ứng dụng
             '/tai-ung-dung': 'ung-dung.html',
             '/tai-ung-dung/': 'ung-dung.html',
@@ -80,6 +82,7 @@ class Router {
             '/tro-choi-tet.html',
             '/noi-chu.html',
             '/ngua-phi-don-tet.html',
+            '/xep-banh-chung.html',
         ];
         const shouldKeepHtml = keepHtmlPages.some(p => currentPath === p || currentPath.startsWith(p));
         if (shouldKeepHtml) return;

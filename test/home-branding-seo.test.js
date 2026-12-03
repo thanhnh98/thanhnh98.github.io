@@ -193,16 +193,17 @@ test('loi chuc tet page is indexable and supports the wishes CTA', () => {
   assert.match(sitemap, /https:\/\/saptet\.vn\/loi-chuc-tet\.html/);
 });
 
-test('tro choi tet page is a three-game hub', () => {
+test('tro choi tet page is a four-game hub', () => {
   const html = read('tro-choi-tet.html');
   const css = read('css/games-hub.css');
 
   assert.equal((html.match(/<h1\b/g) || []).length, 1);
-  assert.equal((html.match(/data-game-card=/g) || []).length, 3);
+  assert.equal((html.match(/data-game-card=/g) || []).length, 4);
   assert.match(html, /href="\/o-an-quan\.html"[^>]+data-game-card="o_an_quan"/);
   assert.match(html, /class="games-hub-grid"/);
   assert.match(html, /href="\/ngua-phi-don-tet\.html"/);
   assert.match(html, /href="\/noi-chu\.html"/);
+  assert.match(html, /href="\/xep-banh-chung\.html"[^>]+data-game-card="stack_cake"/);
   assert.match(html, /horse-mascot\.webp/);
   assert.match(html, /"@type":"CollectionPage"/);
   assert.match(css, /grid-template-columns:\s*repeat\(2,/);
