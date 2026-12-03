@@ -55,11 +55,12 @@ test('UI uses icons, not emoji', () => {
   assert.doesNotMatch(controller, emoji);
 });
 
-test('the page is listed on the games hub, in the sitemap and in the nav', () => {
+test('the page is listed on the homepage, the games hub, the sitemap and the nav', () => {
   const hub = read('tro-choi-tet.html');
   assert.match(hub, /href="\/xep-banh-chung\.html" data-game-card="stack_cake"/);
   assert.match(hub, /"numberOfItems":4/);
   assert.equal((hub.match(/data-game-card=/g) || []).length, 4);
+  assert.match(read('index.html'), /class="home-game-card home-game-card-stack" href="\/xep-banh-chung\.html" data-home-game-entry data-home-game="stack_cake"/);
   assert.match(read('sitemap.xml'), /<loc>https:\/\/saptet\.vn\/xep-banh-chung\.html<\/loc>/);
   assert.match(read('js/header-loader.js'), /filename === 'xep-banh-chung\.html'/);
   assert.match(read('js/navigation.js'), /'\/xep-banh-chung\.html': 'xep-banh-chung\.html'/);
