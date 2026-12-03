@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Xếp Bánh Chưng – Game xếp tháp đón Tết | Sắp Tết</title>
+  <meta name="description" content="Chơi Xếp Bánh Chưng miễn phí trên trình duyệt: chạm để thả bánh, thả khít để cộng combo, xếp tháp qua hoàng hôn, đêm 30 tới giao thừa.">
+  <meta name="keywords" content="xếp bánh chưng, game xếp tháp, game Tết, trò chơi Tết online, stack game, bánh chưng">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#3a1c0c">
+  <link rel="canonical" href="https://saptet.vn/xep-banh-chung.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://saptet.vn/xep-banh-chung.html">
+  <meta property="og:site_name" content="Sắp Tết">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:title" content="Xếp Bánh Chưng – Game xếp tháp đón Tết | Sắp Tết">
+  <meta property="og:description" content="Chạm để thả bánh, thả khít để cộng combo và xếp tháp bánh chưng cao tới giao thừa.">
+  <meta property="og:image" content="https://saptet.vn/assets/images/xep-banh-chung/cover.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://saptet.vn/assets/images/xep-banh-chung/cover.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/images/xep-banh-chung/skin_banh_chung.webp" as="image">
+  <link rel="preload" href="assets/images/xep-banh-chung/sky_afternoon.webp" as="image">
+  <link rel="stylesheet" href="css/style.css?v=20260914a">
+  <link rel="stylesheet" href="css/colors.css?v=20260830">
+  <link rel="stylesheet" href="css/xep-banh-chung.css?v=20261203">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebPage","name":"Xếp Bánh Chưng","description":"Game xếp tháp bánh chưng đón Tết, chơi miễn phí trên trình duyệt.","url":"https://saptet.vn/xep-banh-chung.html","inLanguage":"vi-VN","isPartOf":{"@type":"WebSite","name":"Sắp Tết","url":"https://saptet.vn/"},"mainEntity":{"@type":"VideoGame","name":"Xếp Bánh Chưng","genre":["Arcade","Casual"],"gamePlatform":["Web Browser","Android","iOS"],"playMode":"SinglePlayer","inLanguage":"vi-VN","image":"https://saptet.vn/assets/images/xep-banh-chung/cover.webp"}}
+  </script>
+  <!-- Microsoft Clarity -->
+  <script>
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, 'clarity', 'script', 'rw42vujbmw');
+  </script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3395045728500314" crossorigin="anonymous"></script>
+</head>
+<body class="xbc-page">
+  <div id="header-container"></div>
+
+  <main class="xbc-main">
+    <div class="xbc-layout">
+      <section class="xbc-game" id="xbc-game" data-screen="menu" aria-labelledby="xbc-title">
+        <div class="xbc-stage" id="xbc-stage" tabindex="-1" role="application" aria-label="Xếp Bánh Chưng. Chạm, click hoặc nhấn phím cách để thả bánh; Esc để tạm dừng.">
+          <canvas id="xbc-canvas" class="xbc-canvas" aria-hidden="true"></canvas>
+
+          <!-- Start screen -->
+          <div class="xbc-start" id="xbc-start">
+            <div class="xbc-topbar">
+              <a class="xbc-round-btn" href="/tro-choi-tet.html" aria-label="Về danh sách trò chơi"><i data-lucide="arrow-left" aria-hidden="true"></i></a>
+              <span class="xbc-topbar-space"></span>
+              <button class="xbc-round-btn" id="xbc-guide-btn" type="button" aria-label="Cách chơi"><i data-lucide="info" aria-hidden="true"></i></button>
+              <button class="xbc-round-btn" type="button" data-xbc-sound aria-pressed="true" aria-label="Tắt âm thanh"><i data-lucide="volume-2" data-icon-on aria-hidden="true"></i><i data-lucide="volume-x" data-icon-off hidden aria-hidden="true"></i></button>
+            </div>
+            <div class="xbc-title-card">
+              <img class="xbc-title-icon" src="assets/images/xep-banh-chung/icon.webp" alt="" width="84" height="84">
+              <h1 id="xbc-title">Xếp Bánh Chưng</h1>
+              <div class="xbc-record">
+                <p class="xbc-record-label"><i data-lucide="trophy" aria-hidden="true"></i>KỶ LỤC</p>
+                <p class="xbc-record-value"><strong id="xbc-best">0</strong><span id="xbc-best-floors">Chưa có ván nào</span></p>
+              </div>
+            </div>
+            <div class="xbc-start-actions">
+              <button class="xbc-play-btn" id="xbc-play" type="button"><i data-lucide="play" aria-hidden="true"></i><span>Chơi</span></button>
+              <div class="xbc-start-row">
+                <button class="xbc-small-btn" id="xbc-guide-link" type="button"><span class="xbc-small-icon"><i data-lucide="circle-help" aria-hidden="true"></i></span><span>Cách chơi</span></button>
+                <button class="xbc-small-btn" id="xbc-skins-btn" type="button"><span class="xbc-small-icon"><i data-lucide="layers" aria-hidden="true"></i></span><span>Kiểu bánh</span></button>
+                <a class="xbc-small-btn" href="#xbc-app"><span class="xbc-small-icon"><i data-lucide="smartphone" aria-hidden="true"></i></span><span>Tải app</span></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- HUD -->
+          <div class="xbc-hud-wrap" id="xbc-hud" hidden>
+            <div class="xbc-hud">
+              <button class="xbc-round-btn" id="xbc-pause-btn" type="button" aria-label="Tạm dừng"><i data-lucide="pause" aria-hidden="true"></i></button>
+              <div class="xbc-hud-value"><small>Điểm</small><strong id="xbc-score" class="is-gold">0</strong></div>
+              <div class="xbc-hud-value"><small>Tầng</small><strong id="xbc-floors">0</strong></div>
+              <div class="xbc-hud-value xbc-hud-sky"><small>Trời</small><strong id="xbc-sky" class="is-cream">Chiều</strong></div>
+              <button class="xbc-round-btn" type="button" data-xbc-sound aria-pressed="true" aria-label="Tắt âm thanh"><i data-lucide="volume-2" data-icon-on aria-hidden="true"></i><i data-lucide="volume-x" data-icon-off hidden aria-hidden="true"></i></button>
+            </div>
+            <div class="xbc-chips" id="xbc-chips" aria-live="polite">
+              <span class="xbc-chip is-combo" id="xbc-combo-chip" hidden>Khít x2</span>
+              <span class="xbc-chip is-best" id="xbc-best-chip" hidden>Kỷ lục mới!</span>
+            </div>
+          </div>
+          <p class="xbc-tap-hint" id="xbc-tap-hint" hidden><i data-lucide="pointer" aria-hidden="true"></i>Chạm để thả bánh</p>
+
+          <!-- Pause -->
+          <div class="xbc-scrim" id="xbc-pause-card" hidden data-xbc-card>
+            <div class="xbc-card xbc-card-small" role="dialog" aria-modal="true" aria-labelledby="xbc-pause-title">
+              <h2 id="xbc-pause-title">Tạm dừng</h2>
+              <button class="xbc-play-btn" id="xbc-resume" type="button"><i data-lucide="play" aria-hidden="true"></i><span>Chơi tiếp</span></button>
+              <button class="xbc-red-btn" id="xbc-restart" type="button"><i data-lucide="rotate-ccw" aria-hidden="true"></i><span>Chơi lại</span></button>
+              <button class="xbc-text-btn" id="xbc-quit" type="button">Thoát ván</button>
+            </div>
+          </div>
+
+          <!-- Result -->
+          <div class="xbc-scrim" id="xbc-result-card" hidden data-xbc-card>
+            <div class="xbc-card xbc-result" role="dialog" aria-modal="true" aria-labelledby="xbc-result-title">
+              <span class="xbc-badge" id="xbc-result-badge" hidden>KỶ LỤC MỚI!</span>
+              <h2 id="xbc-result-title">Tháp 0 tầng!</h2>
+              <p class="xbc-result-line" id="xbc-result-line"></p>
+              <strong class="xbc-result-score" id="xbc-result-score">0</strong>
+              <p class="xbc-result-best" id="xbc-result-best"></p>
+              <div class="xbc-stats">
+                <div><strong id="xbc-result-floors">0</strong><small>Tầng</small></div>
+                <div><strong id="xbc-result-perfects">0</strong><small>Khít</small></div>
+                <div><strong id="xbc-result-combo">0</strong><small>Combo</small></div>
+              </div>
+              <button class="xbc-red-btn" id="xbc-replay" type="button"><i data-lucide="rotate-ccw" aria-hidden="true"></i><span>Chơi lại</span></button>
+              <div class="xbc-app-box">
+                <p class="xbc-app-box-title"><img src="assets/images/ic_app-208.webp" alt="" width="28" height="28">Chơi tiếp trên app Sắp Tết</p>
+                <ul>
+                  <li><i data-lucide="heart-pulse" aria-hidden="true"></i>Hụt bánh vẫn được hồi sinh 1 lần</li>
+                  <li><i data-lucide="calendar-check" aria-hidden="true"></i>Thử thách ngày nhận vàng</li>
+                  <li><i data-lucide="trophy" aria-hidden="true"></i>Bảng xếp hạng toàn quốc</li>
+                </ul>
+                <div class="xbc-store-row">
+                  <a class="xbc-store" data-xbc-store="android" data-xbc-source="result" href="https://play.google.com/store/apps/details?id=com.thanh_nguyen.tet_count_down" target="_blank" rel="noopener"><img src="assets/images/google_play.png" alt="" width="22" height="22"><span><small>Tải trên</small>Google Play</span></a>
+                  <a class="xbc-store" data-xbc-store="ios" data-xbc-source="result" href="https://apps.apple.com/app/id6743064990" target="_blank" rel="noopener"><img src="assets/images/apple_store.png" alt="" width="22" height="22"><span><small>Tải trên</small>App Store</span></a>
+                </div>
+              </div>
+              <button class="xbc-text-btn" id="xbc-result-menu" type="button"><i data-lucide="house" aria-hidden="true"></i>Về màn chính</button>
+            </div>
+          </div>
+
+          <!-- How to play -->
+          <div class="xbc-scrim" id="xbc-guide-card" hidden data-xbc-card>
+            <div class="xbc-card" role="dialog" aria-modal="true" aria-labelledby="xbc-guide-title">
+              <button class="xbc-close" type="button" data-xbc-close aria-label="Đóng"><i data-lucide="x" aria-hidden="true"></i></button>
+              <h2 id="xbc-guide-title">Cách chơi</h2>
+              <ul class="xbc-guide">
+                <li><span class="xbc-guide-icon is-gold"><i data-lucide="pointer" aria-hidden="true"></i></span>Chạm để thả bánh, xếp tháp thật cao đón giao thừa</li>
+                <li><span class="xbc-guide-icon is-orange"><i data-lucide="sparkles" aria-hidden="true"></i></span>Thả khít: cộng combo, từ x3 bánh nở to lại</li>
+                <li><span class="xbc-guide-icon is-red"><i data-lucide="scissors" aria-hidden="true"></i></span>Phần lệch bị cắt mất, bánh nhỏ dần</li>
+                <li><span class="xbc-guide-icon is-blue"><i data-lucide="wind" aria-hidden="true"></i></span>Tầng 25 có gió, tầng 50 là giao thừa</li>
+                <li><span class="xbc-guide-icon is-green"><i data-lucide="keyboard" aria-hidden="true"></i></span>Trên máy tính: phím cách để thả, Esc để tạm dừng</li>
+                <li><span class="xbc-guide-icon is-purple"><i data-lucide="smartphone" aria-hidden="true"></i></span>App Sắp Tết có thêm hồi sinh, thử thách ngày và bảng xếp hạng</li>
+              </ul>
+              <button class="xbc-play-btn" type="button" data-xbc-close><span>Đã hiểu</span></button>
+            </div>
+          </div>
+
+          <!-- Cake skins: the app's shop, shown as a teaser -->
+          <div class="xbc-scrim" id="xbc-skins-card" hidden data-xbc-card>
+            <div class="xbc-card xbc-skins" role="dialog" aria-modal="true" aria-labelledby="xbc-skins-title">
+              <button class="xbc-close" type="button" data-xbc-close aria-label="Đóng"><i data-lucide="x" aria-hidden="true"></i></button>
+              <h2 id="xbc-skins-title">Kiểu bánh</h2>
+              <p class="xbc-card-sub">Đổi hình bánh trong app Sắp Tết, luật chơi giữ nguyên.</p>
+              <ul class="xbc-skins-grid" id="xbc-skins-grid"></ul>
+              <div class="xbc-store-row">
+                <a class="xbc-store" data-xbc-store="android" data-xbc-source="skins" href="https://play.google.com/store/apps/details?id=com.thanh_nguyen.tet_count_down" target="_blank" rel="noopener"><img src="assets/images/google_play.png" alt="" width="22" height="22"><span><small>Tải trên</small>Google Play</span></a>
+                <a class="xbc-store" data-xbc-store="ios" data-xbc-source="skins" href="https://apps.apple.com/app/id6743064990" target="_blank" rel="noopener"><img src="assets/images/apple_store.png" alt="" width="22" height="22"><span><small>Tải trên</small>App Store</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="xbc-side" id="xbc-app" aria-labelledby="xbc-app-title">
+        <p class="xbc-eyebrow">Mini game của Sắp Tết</p>
+        <h2 id="xbc-app-title">Xếp tháp bánh chưng, đón giao thừa</h2>
+        <p class="xbc-lead">Bánh chưng trượt qua lại trên mâm. Chạm đúng lúc để thả bánh: thả khít thì cộng combo, lệch thì phần thừa bị cắt và bánh nhỏ dần. Trời chuyển từ chiều 30 sang hoàng hôn, đêm, giao thừa rồi sáng mùng Một.</p>
+        <div class="xbc-app-card">
+          <img src="assets/images/ic_app-208.webp" alt="Biểu tượng ứng dụng Sắp Tết" width="64" height="64">
+          <div>
+            <h3>Chơi trọn bộ trên app Sắp Tết</h3>
+            <ul>
+              <li><i data-lucide="heart-pulse" aria-hidden="true"></i>Hồi sinh 1 lần mỗi ván</li>
+              <li><i data-lucide="calendar-check" aria-hidden="true"></i>3 tháp thử thách mỗi ngày, thưởng vàng</li>
+              <li><i data-lucide="layers" aria-hidden="true"></i>7 kiểu bánh: bánh tét, bánh chưng gấc, hộp mứt…</li>
+              <li><i data-lucide="trophy" aria-hidden="true"></i>Bảng xếp hạng toàn quốc</li>
+              <li><i data-lucide="timer" aria-hidden="true"></i>Đếm ngược Tết, lịch vạn niên và nhiều trò chơi khác</li>
+            </ul>
+          </div>
+          <div class="xbc-store-row">
+            <a class="xbc-store" data-xbc-store="android" data-xbc-source="side" href="https://play.google.com/store/apps/details?id=com.thanh_nguyen.tet_count_down" target="_blank" rel="noopener"><img src="assets/images/google_play.png" alt="" width="22" height="22"><span><small>Tải trên</small>Google Play</span></a>
+            <a class="xbc-store" data-xbc-store="ios" data-xbc-source="side" href="https://apps.apple.com/app/id6743064990" target="_blank" rel="noopener"><img src="assets/images/apple_store.png" alt="" width="22" height="22"><span><small>Tải trên</small>App Store</span></a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <section class="xbc-seo" aria-labelledby="xbc-seo-title">
+      <h2 id="xbc-seo-title">Luật chơi Xếp Bánh Chưng</h2>
+      <div class="xbc-seo-grid">
+        <article>
+          <h3>Thả bánh và cắt phần lệch</h3>
+          <p>Mỗi tầng, một chiếc bánh chưng trượt sang trái rồi sang phải phía trên tháp. Chạm, click hoặc nhấn phím cách để thả. Phần bánh lệch ra ngoài chiếc bánh bên dưới bị cắt rơi xuống, nên tháp hẹp dần. Bánh không chạm vào tháp là hụt và ván kết thúc.</p>
+        </article>
+        <article>
+          <h3>Thả khít, combo và bánh nở to</h3>
+          <p>Thả gần đúng tâm là <strong>Khít</strong>: không mất phần nào và được cộng combo. Mỗi tầng được 10 điểm, một lần Khít cộng thêm 10 điểm nhân với combo (tối đa x5). Từ combo x3, mỗi lần Khít làm bánh nở to lại một chút, tới bằng chiếc bánh đầu tiên.</p>
+        </article>
+        <article>
+          <h3>Từ chiều 30 tới sáng mùng Một</h3>
+          <p>Tháp càng cao, bánh trượt càng nhanh. Tầng 15 trời ngả hoàng hôn, tầng 30 là đêm 30 Tết, từ tầng 25 bắt đầu có gió làm bánh trượt nhanh hoặc chậm đi, tầng 50 là giao thừa với pháo hoa, tầng 75 là sáng mùng Một và tầng 100 là Lộc xuân.</p>
+        </article>
+      </div>
+      <p class="xbc-note">Kỷ lục được lưu ngay trên trình duyệt của bạn. Trò chơi trên web không có bảng xếp hạng; muốn so điểm với mọi người, hãy chơi trong app Sắp Tết.</p>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+  <script src="https://unpkg.com/lucide@1.48.0/dist/umd/lucide.min.js"></script>
+  <script src="js/header-loader.js"></script><script src="js/navigation.js?v=20261203"></script><script src="js/icons.js"></script><script src="js/analytics.js"></script>
+  <script src="js/stack-cake-engine.js?v=20261203"></script>
+  <script src="js/stack-cake-game.js?v=20261203"></script>
+  <script src="js/footer.js"></script>
+</body>
+</html>

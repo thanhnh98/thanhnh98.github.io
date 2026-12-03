@@ -57,7 +57,9 @@ class HeaderLoader {
             filename === 'ngua-phi-don-tet.html' ||
             normalizedPath === '/ngua-phi-don-tet' ||
             filename === 'o-an-quan.html' ||
-            normalizedPath === '/o-an-quan'
+            normalizedPath === '/o-an-quan' ||
+            filename === 'xep-banh-chung.html' ||
+            normalizedPath === '/xep-banh-chung'
         ) {
             return 'games';
         } else if (filename === 'index.html' || filename === '') {
