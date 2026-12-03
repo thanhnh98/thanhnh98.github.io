@@ -23,7 +23,7 @@ const ICONS = [
   // sap-cuoi/index.html
   'heart-handshake', 'lock-keyhole', 'upload',
   // components/header.html
-  'book-open', 'calendar', 'chevron-down', 'globe', 'newspaper', 'qr-code', 'timer', 'users', 'utensils-crossed',
+  'book-open', 'calendar', 'chevron-down', 'globe', 'newspaper', 'qr-code', 'scroll-text', 'timer', 'users', 'utensils-crossed',
 ];
 
 function download(url) {

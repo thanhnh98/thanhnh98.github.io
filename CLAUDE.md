@@ -23,6 +23,7 @@ Content language is Vietnamese; all date math is Vietnam time (UTC+7). The sibli
 | `npm run generate-events` | Regenerates the 37 event pages + hub + sitemap event block. |
 | `npm run generate-holidays` | Regenerates the English holiday countdown pages (`/christmas`, `/ramadan`, …), the `/countdowns` hub and the sitemap holiday block. |
 | `npm run inject-tet-seo` | Pre-renders day-count SEO text/JSON-LD into the countdown landing pages. |
+| `npm run generate-van-khan` | Re-renders the prayers in `van-khan.html` from `data/van-khan.json` (copy of api-v2 `van-khan`). |
 | `npm run inject-lunar-today` | Pre-renders today's lunar/almanac data (bloc, details, FAQ, JSON-LD, title, meta) into `lich-am-hom-nay.html`. Idempotent; also runs in the daily workflow. |
 | `npm run deploy` | `predeploy` (build runner + `update-version`) then commits `sw.js .version .last_build_id` and pushes `master`. |
 | `npm run crawl` | VNExpress Tết-article crawler (`crawl-tet-articles.js`) that rewrites `blog.html`. Legacy; `tin-tuc/` is the live blog. |
@@ -39,6 +40,7 @@ No lint step. `.github/workflows/deploy.yml` would re-run build → clean-urls �
 - `tin-tuc/<slug>/index.html` redirect stubs (GitHub Pages ignores `_redirects`; the file is kept but inert), and for deleted posts listed in `data/removed-news.json` also `tin-tuc/<slug>.html`.
 - Directory pages (`slug/index.html`) must use the trailing-slash URL `/slug/` in canonical, sitemap and links — GitHub Pages 301s `/slug` → `/slug/`. `test/indexing-canonical.test.js` enforces this.
 - The day count in `index.html` / the Tết landings (`data-seo="days-until-tet"`, `data-seo="giao-thua-days"`, `data-seo="live-days-answer"`, and the homepage/giao-thừa meta description) is rewritten daily by `inject-tet-seo`; the script throws if a target element is missing.
+- The `VAN_KHAN_SCHEMA` / `VAN_KHAN_LIST` blocks in `van-khan.html` (the 9 prayers, table of contents, `ItemList` JSON-LD), rendered from `data/van-khan.json` by `npm run generate-van-khan`. That JSON is a byte copy of api-v2 `van-khan` (the file both apps read): edit the prayers there, copy it here, regenerate. `test/van-khan.test.js` fails when the page is stale.
 - `.version`, `.last_build_id`, the `CACHE_NAME` line in `sw.js`.
 - The injected SEO snippet blocks in `index.html`, `con-bao-nhieu-ngay-nua-den-tet/index.html`, `con-bao-nhieu-ngay-nua-den-giao-thua/index.html`.
 - The `<!-- LUNAR_TODAY -->` block, the `#bloc-*`/`#detail-*`/`#faq-*` texts, `<title>`, meta description and `#faq-schema` in `lich-am-hom-nay.html` (rewritten by `inject-lunar-today`).
