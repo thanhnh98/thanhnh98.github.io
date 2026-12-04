@@ -305,7 +305,7 @@ test('the site dictionary is the api-v2 words_json with its rare list', () => {
   const payload = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'assets', 'files', 'words_json.txt'), 'utf8'));
   assert.ok(payload.data.length > 30000);
   assert.ok(payload.rare.length > 0);
-  for (const word of ['lượng giác', 'lượng tử', 'ánh dương', 'hoá học', 'hóa học']) {
+  for (const word of ['lượng giác', 'lượng tử', 'ánh dương', 'thứ tha', 'hoá học', 'hóa học']) {
     assert.ok(payload.data.includes(word), word);
   }
   const controller = fs.readFileSync(path.join(__dirname, '..', 'js', 'word-chain-game.js'), 'utf8');

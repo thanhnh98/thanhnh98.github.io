@@ -4,7 +4,7 @@
   if (typeof document === 'undefined') return;
 
   // Bump with every copy of api-v2 words/words_json, or browsers keep the old dictionary.
-  const DICTIONARY_VERSION = '2026-12-03';
+  const DICTIONARY_VERSION = '2026-12-04';
   const $ = (id) => document.getElementById(id);
   const elements = {
     board: $('noi-chu-game'),
