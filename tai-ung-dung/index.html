@@ -3,13 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Đang chuyển hướng…</title>
+  <title>Tải ứng dụng Sắp Tết</title>
   <link rel="canonical" href="https://saptet.vn/ung-dung.html" />
-  <meta http-equiv="refresh" content="0;url=/ung-dung.html" />
   <meta name="robots" content="noindex, follow" />
-  <script>location.replace("/ung-dung.html" + window.location.search);</script>
+  <!-- Link tải chung của app: iPhone/iPad → App Store, Android → Google Play, còn lại → /ung-dung -->
+  <script>
+    (function () {
+      var ua = navigator.userAgent || navigator.vendor || '';
+      var to = '/ung-dung.html' + location.search;
+      if (/android/i.test(ua)) to = 'https://play.google.com/store/apps/details?id=com.thanh_nguyen.tet_count_down';
+      else if (/iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) to = 'https://apps.apple.com/vn/app/id6743064990';
+      location.replace(to);
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url=/ung-dung.html" /></noscript>
 </head>
 <body>
-  <p>Đang chuyển đến <a href="/ung-dung.html">Ứng dụng Sắp Tết</a>…</p>
+  <p>Đang mở <a href="/ung-dung.html">Ứng dụng Sắp Tết</a>…</p>
 </body>
 </html>
