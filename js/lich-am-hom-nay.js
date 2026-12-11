@@ -43,9 +43,7 @@
     setText('bloc-lunar-day', a.lunar.day === 1 ? 'Mùng 1' : String(a.lunar.day));
     setText('bloc-lunar-month', 'Tháng ' + a.lunarMonthName + (a.lunar.isLeapMonth ? ' (nhuận)' : '') + ' Âm Lịch');
     setText('bloc-canchi', 'Ngày ' + a.canChi.day.can + ' ' + a.canChi.day.chi);
-    if (isToday) {
-      setText('lunar-today-summary', 'Hôm nay, ' + a.weekday + ' ' + formatSolar(date) + ', là ngày ' + lunarLabel(a) + ' năm ' + a.canChi.year.can + ' ' + a.canChi.year.chi + ' (ngày ' + a.canChi.day.can + ' ' + a.canChi.day.chi + ').');
-    }
+
 
     setText('details-heading', isToday ? 'Thông Tin Chi Tiết Ngày Hôm Nay' : 'Thông Tin Chi Tiết Ngày ' + formatSolar(date));
     setText('detail-canchi', 'Ngày ' + a.canChi.day.can + ' ' + a.canChi.day.chi + ', Tháng ' + a.canChi.month.can + ' ' + a.canChi.month.chi + ', Năm ' + a.canChi.year.can + ' ' + a.canChi.year.chi);
@@ -72,6 +70,7 @@
     // The URL always describes today's date, even when a visitor explores another day.
     var todayAlmanac = isToday ? a : almanac.getAlmanac(today);
     var solarText = formatSolar(today);
+    setText('lunar-today-summary', 'Hôm nay, ' + todayAlmanac.weekday + ' ' + solarText + ', là ngày ' + lunarLabel(todayAlmanac) + ' năm ' + todayAlmanac.canChi.year.can + ' ' + todayAlmanac.canChi.year.chi + ' (ngày ' + todayAlmanac.canChi.day.can + ' ' + todayAlmanac.canChi.day.chi + ').');
     document.title = 'Lịch âm hôm nay ' + solarText + ' | Ngày âm, giờ tốt';
     var metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
@@ -148,6 +147,7 @@
         if (sameDay(current, selectedDate)) cls.push('selected');
         var cell = makeDayCell(current, cls.join(' '));
         cell.addEventListener('click', function () {
+          track('lunar_select_day', { source: 'calendar' });
           selectDate(current, false);
         });
         grid.appendChild(cell);
@@ -186,7 +186,7 @@
         link.type = 'button';
         link.className = 'convert-jump';
         link.textContent = 'Xem chi tiết ngày này';
-        link.addEventListener('click', function () { selectDate(date, true); });
+        link.addEventListener('click', function () { track('lunar_select_day', { source: 'converter' }); selectDate(date, true); });
         result.appendChild(document.createTextNode(' '));
         result.appendChild(link);
       }
@@ -275,14 +275,48 @@
     generateMonthCalendar(currentCalendarDate);
 
     $('prev-month-btn').addEventListener('click', function () {
+      track('lunar_month_change', { direction: 'previous' });
       currentCalendarDate.setMonth(currentCalendarDate.getMonth() - 1);
       generateMonthCalendar(currentCalendarDate);
     });
     $('next-month-btn').addEventListener('click', function () {
+      track('lunar_month_change', { direction: 'next' });
       currentCalendarDate.setMonth(currentCalendarDate.getMonth() + 1);
       generateMonthCalendar(currentCalendarDate);
     });
-    $('today-btn').addEventListener('click', function () { selectDate(getVietnamToday(), false); });
+    $('today-btn').addEventListener('click', function () { track('lunar_select_day', { source: 'today' }); selectDate(getVietnamToday(), false); });
+
+    var milestone = almanac.nextLunarMilestone(today);
+    setText('lunar-milestone', milestone.label);
+    $('lunar-milestone').addEventListener('click', function () {
+      track('lunar_milestone_click', { milestone: milestone.type });
+      selectDate(milestone.date, true);
+    });
+
+    var timer;
+    function refreshCivilDay() {
+      clearTimeout(timer);
+      var now = new Date();
+      var next = getVietnamToday(now);
+      if (!sameDay(today, next)) {
+        var followingToday = sameDay(selectedDate, today);
+        today = next;
+        milestone = almanac.nextLunarMilestone(today);
+        setText('lunar-milestone', milestone.label);
+        if (followingToday) selectDate(today, false);
+        else {
+          updateDateDetails(selectedDate);
+          generateMonthCalendar(currentCalendarDate);
+        }
+      }
+      var midnight = Date.UTC(next.getFullYear(), next.getMonth(), next.getDate() + 1, -7);
+      timer = setTimeout(refreshCivilDay, midnight - now.getTime() + 50);
+    }
+    refreshCivilDay();
+    window.addEventListener('pageshow', refreshCivilDay);
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden) refreshCivilDay();
+    });
 
     bindConverter();
     bindKeepActions();
@@ -296,6 +330,7 @@
     if (!toggle || !section) return;
     toggle.addEventListener('click', function () {
       var open = section.classList.toggle('open');
+      track('lunar_calendar_toggle', { state: open ? 'open' : 'closed' });
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
       toggle.lastChild.textContent = open ? ' Ẩn lịch' : ' Chọn ngày khác';
     });

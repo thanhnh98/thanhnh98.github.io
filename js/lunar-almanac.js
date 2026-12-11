@@ -155,6 +155,21 @@
     return SOLAR_TERMS[Math.floor(sunLongitudeDegrees(jd) / 15) % 24];
   }
 
+  function nextLunarMilestone(today) {
+    var date = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    // The first or fifteenth always falls within the next 16 civil days.
+    for (var days = 1; days <= 16; days++) {
+      date.setDate(date.getDate() + 1);
+      var lunar = lunarCalendar.calculateLunarDate(date);
+      if (lunar.day !== 1 && lunar.day !== 15) continue;
+      var name = lunar.day === 15 ? 'Rằm' : 'mùng Một';
+      var month = LUNAR_MONTH_NAMES[lunar.month - 1] + (lunar.isLeapMonth ? ' nhuận' : '');
+      var label = 'Còn ' + days + ' ngày đến ' + name + ' tháng ' + month +
+        ' · ' + WEEKDAYS[date.getDay()] + ', ' + date.getDate() + '/' + (date.getMonth() + 1);
+      return { date: date, type: lunar.day === 15 ? 'full_moon' : 'first_day', label: label };
+    }
+  }
+
   function getAlmanac(date) {
     var lunarRaw = lunarCalendar.calculateLunarDate(date);
     var canChi = getCanChi(date);
@@ -188,6 +203,7 @@
     getDirections: getDirections,
     getConflictAges: getConflictAges,
     getSolarTerm: getSolarTerm,
+    nextLunarMilestone: nextLunarMilestone,
     getAlmanac: getAlmanac
   };
 });

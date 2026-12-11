@@ -95,6 +95,8 @@ function injectLunarToday(html, date) {
   out = setElementText(out, 'bloc-canchi', `Ngày ${a.canChi.day.can} ${a.canChi.day.chi}`);
   out = setElementText(out, 'month-title-display', `Tháng ${a.solar.month} năm ${a.solar.year}`);
 
+  out = setElementText(out, 'lunar-milestone', almanac.nextLunarMilestone(date).label);
+
   // Details
   out = setElementText(out, 'detail-canchi', `Ngày ${a.canChi.day.can} ${a.canChi.day.chi}, Tháng ${a.canChi.month.can} ${a.canChi.month.chi}, Năm ${a.canChi.year.can} ${a.canChi.year.chi}`);
   out = setElementText(out, 'detail-tiet-nguhanh', `Tiết khí: ${a.solarTerm} | Ngũ hành ngày: ${a.napAm.element} (${a.napAm.name})`);

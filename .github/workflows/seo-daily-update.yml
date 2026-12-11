@@ -2,8 +2,8 @@ name: Daily Tết SEO snippet update
 
 on:
   schedule:
-    # 00:00 Asia/Ho_Chi_Minh (17:00 UTC)
-    - cron: '0 17 * * *'
+    # 00:03 Asia/Ho_Chi_Minh, off the busy top of the hour.
+    - cron: '3 17 * * *'
   workflow_dispatch:
 
 permissions:
