@@ -39,7 +39,9 @@
     setText('bloc-solar-weekday', a.weekday);
     setText('bloc-solar-day', pad2(a.solar.day));
     setText('bloc-solar-meta', 'Tháng ' + a.solar.month + ' năm ' + a.solar.year);
-    setText('bloc-lunar-label', isToday ? 'Âm lịch hôm nay' : 'Âm lịch');
+    setText('bloc-lunar-label', almanac.calendarDayCaption(a, isToday));
+    $('prayer-full-moon').hidden = a.lunar.day !== 15;
+    $('prayer-first-day').hidden = a.lunar.day !== 1;
     setText('bloc-lunar-day', a.lunar.day === 1 ? 'Mùng 1' : String(a.lunar.day));
     setText('bloc-lunar-month', 'Tháng ' + a.lunarMonthName + (a.lunar.isLeapMonth ? ' (nhuận)' : '') + ' Âm Lịch');
     setText('bloc-canchi', 'Ngày ' + a.canChi.day.can + ' ' + a.canChi.day.chi);
@@ -285,6 +287,18 @@
       generateMonthCalendar(currentCalendarDate);
     });
     $('today-btn').addEventListener('click', function () { track('lunar_select_day', { source: 'today' }); selectDate(getVietnamToday(), false); });
+
+    $('tomorrow-btn').addEventListener('click', function () {
+      var tomorrow = getVietnamToday();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      track('lunar_select_day', { source: 'tomorrow' });
+      selectDate(tomorrow, false);
+    });
+    ['prayer-full-moon', 'prayer-first-day'].forEach(function (id) {
+      $(id).addEventListener('click', function () {
+        track('lunar_prayer_click', { milestone: id === 'prayer-full-moon' ? 'full_moon' : 'first_day' });
+      });
+    });
 
     var milestone = almanac.nextLunarMilestone(today);
     setText('lunar-milestone', milestone.label);

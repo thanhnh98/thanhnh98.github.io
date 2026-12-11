@@ -155,6 +155,15 @@
     return SOLAR_TERMS[Math.floor(sunLongitudeDegrees(jd) / 15) % 24];
   }
 
+  function calendarDayCaption(a, isToday) {
+    var occasion = a.lunar.day === 15 ? 'Rằm' : a.lunar.day === 1 ? 'mùng Một' : '';
+    var label = isToday ? 'Âm lịch hôm nay' : 'Âm lịch';
+    if (occasion) {
+      label = isToday ? 'Hôm nay là ' + occasion : 'Ngày ' + occasion;
+    }
+    return label + ' · ' + a.lunar.day + '/' + a.lunar.month + (a.lunar.isLeapMonth ? ' nhuận' : '');
+  }
+
   function nextLunarMilestone(today) {
     var date = new Date(today.getFullYear(), today.getMonth(), today.getDate());
     // The first or fifteenth always falls within the next 16 civil days.
@@ -203,6 +212,7 @@
     getDirections: getDirections,
     getConflictAges: getConflictAges,
     getSolarTerm: getSolarTerm,
+    calendarDayCaption: calendarDayCaption,
     nextLunarMilestone: nextLunarMilestone,
     getAlmanac: getAlmanac
   };

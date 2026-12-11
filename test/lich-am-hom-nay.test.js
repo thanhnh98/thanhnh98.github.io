@@ -12,8 +12,8 @@ const pageScript = fs.readFileSync(path.join(root, 'js', 'lich-am-hom-nay.js'), 
 const FORBIDDEN_CLAIMS = /chính xác nhất|nhanh nhất|may mắn nhất|đem lại may mắn|mang lại (nhiều )?may mắn|rước tài lộc|tránh rủi ro tai ương/i;
 
 test('page loads the shared almanac module and its own DOM script instead of inline tables', () => {
-  assert.match(page, /<script src="js\/lunar-almanac\.js\?v=\d{8}"><\/script>/);
-  assert.match(page, /<script src="js\/lich-am-hom-nay\.js\?v=\d{8}"><\/script>/);
+  assert.match(page, /<script src="js\/lunar-almanac\.js\?v=\d{8}(?:&amp;r=\d+)?"><\/script>/);
+  assert.match(page, /<script src="js\/lich-am-hom-nay\.js\?v=\d{8}(?:&amp;r=\d+)?"><\/script>/);
   assert.doesNotMatch(page, /AUSPICIOUS_HOURS/);
   assert.doesNotMatch(page, /const ACTIVITIES/);
   assert.doesNotMatch(page, /function getNapAm/);
