@@ -958,6 +958,13 @@
         .month-section--side .lunar-date {
             font-size: 0.6rem;
         }
+        .date-shortcuts {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        .date-shortcuts .toggle-calendar-btn { width: auto; margin: 0; }
         .milestone-btn {
             padding: .65rem;
             border: 0;
@@ -1055,7 +1062,7 @@
                             <div class="bloc-divider"></div>
                             
                             <div class="bloc-lunar-section">
-                                <div class="bloc-lunar-label" id="bloc-lunar-label">Âm lịch hôm nay</div>
+                                <div class="bloc-lunar-label" id="bloc-lunar-label">Âm lịch hôm nay · 4/11</div>
                                 <div class="bloc-lunar-day" id="bloc-lunar-day">4</div>
                                 <div class="bloc-lunar-month" id="bloc-lunar-month">Tháng Mười một Âm Lịch</div>
                                 <div class="bloc-canchi" id="bloc-canchi">Ngày Canh Thân</div>
@@ -1063,7 +1070,12 @@
                         </div>
                     </article>
                     <button type="button" class="milestone-btn" id="lunar-milestone">Còn 11 ngày đến Rằm tháng Mười một · Thứ Tư, 23/12</button>
-                    <button type="button" class="toggle-calendar-btn" id="toggle-calendar-btn" aria-expanded="false" aria-controls="month-section"><i data-lucide="calendar-days"></i> Chọn ngày khác</button>
+                    <a id="prayer-full-moon" href="/van-khan#ram-gia-tien" hidden>Xem văn khấn ngày Rằm</a>
+                    <a id="prayer-first-day" href="/van-khan#mung1-gia-tien" hidden>Xem văn khấn mùng Một</a>
+                    <div class="date-shortcuts">
+                        <button type="button" class="keep-btn" id="tomorrow-btn">Ngày mai</button>
+                        <button type="button" class="toggle-calendar-btn" id="toggle-calendar-btn" aria-expanded="false" aria-controls="month-section"><i data-lucide="calendar-days"></i> Chọn ngày khác</button>
+                    </div>
                     <section class="month-section month-section--side" id="month-section" aria-label="Chọn ngày">
                 <div class="month-header">
                     <div class="month-header-left">
@@ -1244,9 +1256,9 @@
     <script src="js/resources.js?v=20260919"></script>
     <script src="js/analytics.js?v=20260919"></script>
     <script src="js/lunar-calendar.js?v=20260919"></script>
-    <script src="js/lunar-almanac.js?v=20261212"></script>
+    <script src="js/lunar-almanac.js?v=20261212&amp;r=2"></script>
     <script src="js/vietnam-date.js?v=20261024"></script>
-    <script src="js/lich-am-hom-nay.js?v=20261212"></script>
+    <script src="js/lich-am-hom-nay.js?v=20261212&amp;r=2"></script>
     <script src="js/pwa-install.js?v=20260919"></script>
     <script src="js/footer.js"></script>
     <script type="module">

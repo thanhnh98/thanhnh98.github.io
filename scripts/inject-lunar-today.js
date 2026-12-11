@@ -86,6 +86,12 @@ function injectLunarToday(html, date) {
   if (!markerRe.test(out)) throw new Error('inject-lunar-today: LUNAR_TODAY markers not found');
   out = out.replace(markerRe, `<!-- LUNAR_TODAY:START -->\n                <p class="hero-today-summary" id="lunar-today-summary">${escapeHtml(summary)}</p>\n                <!-- LUNAR_TODAY:END -->`);
 
+  out = setElementText(out, 'bloc-lunar-label', almanac.calendarDayCaption(a, true));
+  for (const [id, day] of [['prayer-full-moon', 15], ['prayer-first-day', 1]]) {
+    const link = new RegExp('(<a id="' + id + '" href="[^"]+")(?: hidden)?>');
+    out = out.replace(link, a.lunar.day === day ? '$1>' : '$1 hidden>');
+  }
+
   // Bloc
   out = setElementText(out, 'bloc-solar-weekday', a.weekday);
   out = setElementText(out, 'bloc-solar-day', String(a.solar.day).padStart(2, '0'));
