@@ -1,6 +1,6 @@
 // Service Worker for Sắp Tết PWA
 // Version được tự động update bởi scripts/update-version.js khi deploy
-const CACHE_NAME = 'sap-tet-v1.0.1797144361143-ff152b5';
+const CACHE_NAME = 'sap-tet-v1.0.1797147324342-90480b4';
 
 // Invalid subdomains list
 const INVALID_SUBDOMAINS = [
