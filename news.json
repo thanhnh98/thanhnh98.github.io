@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "generatedAt": "2026-11-15T07:09:36.159Z",
+  "generatedAt": "2026-12-29T12:40:34.759Z",
   "items": [
     {
       "slug": "review-quat-mini-goojodoq-100-cap-gio-2026",
@@ -1106,6 +1106,35 @@
         "url": "https://saptet.vn/assets/images/og/sap-cuoi.jpg"
       },
       "detailPage": "./tin-tuc/gioi-thieu-sap-cuoi-tu-mot-lan-thuong-nhau.html"
+    },
+    {
+      "id": "news-045",
+      "slug": "gioi-thieu-hoat-hinh-lang-sap-tet",
+      "title": "Làng Sắp Tết – Phim hoạt hình Tết về 12 con giáp",
+      "summary": "Vì sao Dê xin trả thư trực năm? Ghé Làng Sắp Tết, loạt phim hoạt hình Tết về 12 con giáp Việt Nam, để tìm manh mối nối liền 5 tập đầu.",
+      "category": "entertainment",
+      "publishedAt": "2026-12-29T12:40:34.759Z",
+      "author": "Sắp Tết",
+      "tags": [
+        "lang-sap-tet",
+        "hoat-hinh-tet",
+        "12-con-giap",
+        "tet-dinh-mui-2027"
+      ],
+      "source": {
+        "name": "Playlist Làng Sắp Tết trên YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLWkU7to4ZWAg&utm=saptetvn"
+      },
+      "links": {
+        "canonicalUrl": "https://saptet.vn/tin-tuc/gioi-thieu-hoat-hinh-lang-sap-tet.html",
+        "useAffiliate": false
+      },
+      "thumbnailUrl": "/assets/images/lang-sap-tet/lang-sap-tet.jpg",
+      "thumbnailSource": {
+        "name": "Làng Sắp Tết",
+        "url": "https://saptet.vn/assets/images/lang-sap-tet/lang-sap-tet.jpg"
+      },
+      "detailPage": "./tin-tuc/gioi-thieu-hoat-hinh-lang-sap-tet.html?utm=saptetvn"
     }
   ]
 }

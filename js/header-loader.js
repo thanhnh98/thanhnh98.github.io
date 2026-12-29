@@ -41,6 +41,8 @@ class HeaderLoader {
             return 'summer';
         } else if (normalizedPath === '/sap-co-luong') {
             return 'payday';
+        } else if (normalizedPath === '/lang-sap-tet' || path === '/lang-sap-tet/index.html') {
+            return 'lang-sap-tet';
         } else if (normalizedPath === '/sap-cuoi') {
             return 'wedding';
         } else if (

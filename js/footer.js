@@ -234,7 +234,7 @@ document.addEventListener('DOMContentLoaded', function () {
             .then(function (data) {
                 if (!data || !Array.isArray(data.items)) return;
                 var hit = data.items.find(function (post) {
-                    var dp = (post.detailPage || '').replace(/^\.\//, '');
+                    var dp = (post.detailPage || '').split(/[?#]/)[0].replace(/^\.\//, '');
                     return dp === 'tin-tuc/' + slug + '.html';
                 });
                 if (hit && hit.publishedAt) updateNewsMetaPublishedAt(hit.publishedAt);

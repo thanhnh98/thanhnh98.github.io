@@ -50,6 +50,10 @@ function main() {
   }
 
   const removedSlugs = writeRemovedNewsStubs();
+  const posts = require('../news.json').items;
+  const utmBySlug = new Map(posts.map(post => [
+    post.slug, new URL(post.detailPage, SITE_ORIGIN).searchParams.get('utm')
+  ]));
   const files = fs
     .readdirSync(TIN_TUC_DIR)
     .filter((name) => name.endsWith('.html') && name !== 'index.html')
@@ -66,7 +70,8 @@ function main() {
     }
 
     const canonical = `${SITE_ORIGIN}/tin-tuc/${slug}.html`;
-    const relativeTarget = `../${slug}.html`;
+    const utm = utmBySlug.get(slug);
+    const relativeTarget = `../${slug}.html` + (utm ? '?utm=' + encodeURIComponent(utm) : '');
 
     const html = redirectStub(canonical, relativeTarget, 'bài viết');
 

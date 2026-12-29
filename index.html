@@ -43,6 +43,8 @@
       body.home-preview main > .home-share-strip { display: none; }
       @media (max-width: 699px) { body.home-mobile-experiment .home-retention-deco, body.home-mobile-experiment .home-shop-deco--lantern { display: none; } }
     </style>
+    <link rel="stylesheet" href="css/lang-sap-tet.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="css/lang-sap-tet.css"></noscript>
     <link rel="stylesheet" href="css/pwa.css">
     <link rel="stylesheet" href="css/footer-compact.css?v=20261023-sale">
     <noscript>
@@ -192,7 +194,7 @@
             <button class="preview-icon-button" id="preview-menu-toggle" type="button" aria-label="Mở menu" aria-controls="preview-menu" aria-expanded="false"><span class="preview-more-label">Thêm</span><svg><use href="#p-menu"/></svg></button>
           </div>
           <nav class="preview-menu" id="preview-menu" aria-label="Điều hướng chính" hidden>
-            <a href="/">Trang chủ</a><a href="/lich-van-nien.html">Lịch vạn niên</a><a href="/tro-choi-tet.html">Trò chơi Tết</a><a href="/loi-chuc-tet.html">Lời chúc Tết</a><a href="/cua-hang.html">Cửa hàng Tết</a><a href="/ung-dung.html">Ứng dụng</a><a href="/tin-tuc/">Tin tức</a><button class="preview-menu-share" type="button">Chia sẻ đếm ngược</button><a href="?lang=en" hreflang="en" lang="en" data-site-lang-toggle><span class="site-lang-flag" aria-hidden="true">🇬🇧</span> <span class="site-lang-label">English</span></a>
+            <a href="/">Trang chủ</a><a href="/lich-van-nien.html">Lịch vạn niên</a><a href="/tro-choi-tet.html">Trò chơi Tết</a><a href="/lang-sap-tet/?utm=saptetvn">Làng Sắp Tết</a><a href="/loi-chuc-tet.html">Lời chúc Tết</a><a href="/cua-hang.html">Cửa hàng Tết</a><a href="/ung-dung.html">Ứng dụng</a><a href="/tin-tuc/">Tin tức</a><button class="preview-menu-share" type="button">Chia sẻ đếm ngược</button><a href="?lang=en" hreflang="en" lang="en" data-site-lang-toggle><span class="site-lang-flag" aria-hidden="true">🇬🇧</span> <span class="site-lang-label">English</span></a>
           </nav>
         </header>
       <section class="preview-hero" id="countdown" aria-labelledby="preview-title">
@@ -296,6 +298,25 @@
               <span class="home-game-card-copy"><small>Đấu trí · Tiếng Việt</small><strong>Nối Chữ</strong><span>Nối từ cuối thành từ đầu, đấu với máy trong 60 giây.</span></span>
               <span class="home-game-card-action">Chơi ngay <i data-lucide="arrow-right" aria-hidden="true"></i></span>
             </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="lang-sap-tet" data-home-section="series" aria-labelledby="village-heading">
+        <div class="container home-compact-container">
+          <div class="village-banner">
+            <img class="village-art" src="/assets/images/lang-sap-tet/lang-640.webp"
+                 srcset="/assets/images/lang-sap-tet/lang-640.webp 640w, /assets/images/lang-sap-tet/lang-1280.webp 1280w"
+                 sizes="(max-width: 800px) 100vw, (max-width: 1200px) 54vw, 620px"
+                 width="1280" height="720" alt="Sửu, Heo, Gà, Dê, Ngựa và Dần đón Tết trước cổng làng" loading="lazy" decoding="async" fetchpriority="low">
+            <div class="village-copy">
+              <h2 id="village-heading"><span class="village-label">Phim hoạt hình Tết</span> Làng Sắp Tết</h2>
+              <p class="village-intro">Tới lượt Dê trực năm rồi! Cùng 12 con giáp đếm ngược đến Tết Đinh Mùi 2027 qua 5 tập phim ngắn.</p>
+              <div class="village-actions">
+                <a class="village-play" href="/lang-sap-tet/?utm=saptetvn">Xem hoạt hình Tết</a>
+                <a class="village-link" href="/tin-tuc/gioi-thieu-hoat-hinh-lang-sap-tet.html?utm=saptetvn">Đọc bài giới thiệu</a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
