@@ -46,11 +46,12 @@ test('homepage restores a full viewport mobile countdown with reserved bottom sp
   assert.match(css, /@media \(max-width:\s*768px\)[\s\S]*?\.countdown-section\s*\{[^}]*height:\s*calc\(100svh - 66px\)/);
 });
 
-test('homepage stays compact with eight focused content sections', () => {
+test('homepage stays compact with nine focused content sections', () => {
   const html = read('index.html');
   const primarySections = [...html.matchAll(/<section\b[^>]*data-home-section="[^"]+"/g)];
 
-  assert.equal(primarySections.length, 8);
+  assert.equal(primarySections.length, 9);
+  assert.match(html, /data-home-section="series"/);
   assert.match(html, /data-home-section="hero"/);
   assert.match(html, /data-home-section="today"/);
   assert.match(html, /data-home-section="game"/);
