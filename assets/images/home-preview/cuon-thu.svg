@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 216" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="silk" x2="0" y2="1">
+      <stop stop-color="#960214"/><stop offset=".15" stop-color="#cf1016"/>
+      <stop offset=".5" stop-color="#df2013"/><stop offset=".94" stop-color="#b70615"/><stop offset="1" stop-color="#850012"/>
+    </linearGradient>
+    <linearGradient id="gold">
+      <stop stop-color="#8e4104"/><stop offset=".17" stop-color="#ffbd26"/><stop offset=".36" stop-color="#fff7af"/>
+      <stop offset=".53" stop-color="#ffde58"/><stop offset=".86" stop-color="#c77008"/><stop offset="1" stop-color="#813508"/>
+    </linearGradient>
+    <linearGradient id="petal" x2="0" y2="1">
+      <stop stop-color="#fff7b1"/><stop offset=".42" stop-color="#ffce29"/><stop offset="1" stop-color="#fa8100"/>
+    </linearGradient>
+    <pattern id="waves" width="40" height="20" patternUnits="userSpaceOnUse">
+      <path fill="none" stroke="#ffd769" stroke-width=".85" d="M0 20a20 20 0 0 1 40 0 M5 20a15 15 0 0 1 30 0 M10 20a10 10 0 0 1 20 0 M15 20a5 5 0 0 1 10 0"/>
+    </pattern>
+    <path id="pet" d="M0 1C-20-10-9-23 0-19C10-23 18-9 0 1" fill="url(#petal)"/>
+    <g id="flower">
+      <use href="#pet"/><use href="#pet" transform="rotate(72)"/><use href="#pet" transform="rotate(144)"/>
+      <use href="#pet" transform="rotate(216)"/><use href="#pet" transform="rotate(288)"/>
+      <circle r="5" fill="#bb2802"/><circle r="6" fill="none" stroke="#fff3a5" stroke-width="2.6" stroke-dasharray="2 2.7"/>
+    </g>
+    <g id="pole">
+      <path fill="url(#gold)" d="M-9 4h18v10h6v188H9v10H-9v-10h-6V14h6Z"/>
+      <path fill="none" stroke="#7e3105" stroke-width="2" d="M-15 18h30M-15 25h30M-15 191h30M-15 198h30"/>
+      <path fill="#97101a" d="M-14 29h28v158h-28z"/>
+      <path fill="#f15327" d="M-9 29h7v158h-7z"/>
+      <path fill="#ff9735" d="M-7 29h2v158h-2z"/>
+    </g>
+    <g id="branch">
+      <path fill="none" stroke="#72240f" stroke-width="5" stroke-linecap="round" d="M36 59q46 25 57 63t53 41m-56-47q12-15 9-45m-6 53q19-5 44 6"/>
+      <path fill="#e0a92e" d="M83 98Q59 99 54 116Q78 116 83 98M121 127Q130 102 152 105Q143 124 121 127M89 117Q75 139 93 151Q100 134 89 117"/>
+      <use href="#flower" transform="translate(47 57) scale(1.15)"/>
+      <use href="#flower" transform="translate(98 77) rotate(20) scale(.67)"/>
+      <use href="#flower" transform="translate(79 98) rotate(-28) scale(.95)"/>
+      <use href="#flower" transform="translate(110 133) rotate(14) scale(1.28)"/>
+      <use href="#flower" transform="translate(144 151) scale(.55)"/>
+      <use href="#flower" transform="translate(131 55) scale(.34)"/>
+    </g>
+    <path id="spark" fill="#fff3a9" d="M0-10Q1-1 7 0Q1 1 0 10Q-1 1-7 0Q-1-1 0-10Z"/>
+    <g id="detail" fill="none" stroke="#ffd055" stroke-width="1.6">
+      <path d="M49 176h76c16 0 14-19 4-19s-9 11-4 11h20q13 0 13 9h23"/>
+      <path d="M50 169h40q4-17 18-8m55 11h44"/>
+      <use href="#spark" x="152" y="97"/><use href="#spark" x="177" y="51"/>
+      <use href="#spark" x="78" y="148"/>
+    </g>
+  </defs>
+  <path fill="url(#silk)" stroke="#ffbf32" stroke-width="4" d="M32 24Q330 10 628 24V192Q330 206 32 192Z"/>
+  <path fill="url(#waves)" opacity=".08" d="M32 26Q330 13 628 26V190Q330 203 32 190Z"/>
+  <path fill="none" stroke="#ffcf61" stroke-width="1.6" d="M40 32Q330 18 620 32V184Q330 198 40 184Z"/>
+  <use href="#detail"/><use href="#detail" transform="translate(660) scale(-1 1)"/>
+  <use href="#pole" x="31"/><use href="#pole" x="629"/>
+  <use href="#branch"/><use href="#branch" transform="translate(660 216) rotate(180)"/>
+  <path stroke="#ffca4b" stroke-width="1.7" fill="none" d="M260 45h57m26 0h57M264 173h53m26 0h53"/>
+  <use href="#spark" x="330" y="45"/><use href="#spark" x="330" y="173"/>
+</svg>
