@@ -8,7 +8,7 @@
   var TIME_ZONE = 'Asia/Ho_Chi_Minh';
   var STATE_KEY = 'saptet_home_retention_v1';
   var TET_DATE_KEY = '2027-02-06';
-  var TET_DATE_TIME = new Date('2027-02-06T00:00:00+07:00');
+  var TET_DATE_TIME = new Date(globalThis.HomeEve?.midnight ?? '2027-02-06T00:00:00+07:00');
   var DAY_MS = 24 * 60 * 60 * 1000;
   var ANDROID_APP_URL = 'https://play.google.com/store/apps/details?id=com.thanh_nguyen.tet_count_down';
   var IOS_APP_URL = 'https://apps.apple.com/gb/app/s%E1%BA%AFp-t%E1%BA%BFt-%C4%91%E1%BA%BFm-ng%C6%B0%E1%BB%A3c-t%E1%BA%BFt-2027/id6743064990?platform=iphone';
@@ -210,8 +210,10 @@
   }
 
   function updateCountdown() {
-    var now = new Date();
-    var difference = Math.max(0, TET_DATE_TIME.getTime() - now.getTime());
+    var clock = globalThis.HomeEve;
+    var delta = clock ? clock.now() : Date.now() - TET_DATE_TIME.getTime();
+    var now = new Date(TET_DATE_TIME.getTime() + delta);
+    var difference = clock ? clock.secondsLeft(delta) * 1000 : Math.max(0, -delta);
     var days = Math.floor(difference / DAY_MS);
     var hours = Math.floor((difference % DAY_MS) / 3600000);
     var minutes = Math.floor((difference % 3600000) / 60000);
@@ -516,9 +518,15 @@
     var phase = getHomePhase(now);
     var content = getDailyContent(now, phase);
 
-    updateCountdown();
-    window.setInterval(updateCountdown, 1000);
-    renderHeroToday(now);
+    function tick() {
+      updateCountdown();
+      var ms = globalThis.HomeEve?.now() ?? Date.now();
+      window.setTimeout(tick, 1000 - ((ms % 1000 + 1000) % 1000));
+    }
+    tick();
+    document.addEventListener('visibilitychange', updateCountdown);
+    var clock = globalThis.HomeEve;
+    renderHeroToday(clock ? new Date(clock.midnight + clock.now()) : now);
     renderDailyCard(content, result, storage);
     bindFullCardActions();
     configureSmartAppButtons(navigator);

@@ -187,15 +187,23 @@ self.addEventListener('fetch', event => {
   const isSameOrigin = requestUrl.origin === self.location.origin;
   const isHomePage = isSameOrigin && event.request.mode === 'navigate' &&
     (requestUrl.pathname === '/' || requestUrl.pathname === '/index.html');
+  const isEvePage = isSameOrigin && event.request.mode === 'navigate' &&
+    (requestUrl.pathname === '/giao-thua/' || requestUrl.pathname === '/giao-thua/index.html');
   const isLunarTodayPage = isSameOrigin && event.request.mode === 'navigate' &&
     (requestUrl.pathname === '/lich-am-hom-nay' || requestUrl.pathname === '/lich-am-hom-nay.html');
   const isHomeStylesheet = isSameOrigin && event.request.destination === 'style' &&
     (requestUrl.pathname === '/css/home-preview.css' || requestUrl.pathname === '/css/home-preview-desktop.css' || requestUrl.pathname === '/css/home-retention.css');
+  // A cached timer and a newer stage must agree on the exact midnight boundary.
+  const isHomeClock = isSameOrigin && (
+    ['/js/home-retention.js', '/js/home-preview.js', '/js/home-eve.js', '/css/home-eve.css'].includes(requestUrl.pathname) ||
+    requestUrl.pathname.startsWith('/js/eve/')
+  );
   // The shop feed changes independently of the app shell; refresh it on every visit.
   const isShopCatalog = isSameOrigin && requestUrl.pathname === '/data/aff/products';
-  if (isHomePage || isLunarTodayPage || isHomeStylesheet || isShopCatalog) {
-    const cacheKey = isHomePage || isLunarTodayPage ? requestUrl.pathname : event.request;
-    const networkResponse = fetch(event.request, { cache: isHomePage || isLunarTodayPage || isShopCatalog ? 'no-store' : 'no-cache' });
+  const freshPage = isHomePage || isLunarTodayPage || isEvePage;
+  if (freshPage || isHomeStylesheet || isHomeClock || isShopCatalog) {
+    const cacheKey = freshPage ? requestUrl.pathname : event.request;
+    const networkResponse = fetch(event.request, { cache: freshPage || isShopCatalog ? 'no-store' : 'no-cache' });
     event.waitUntil(networkResponse.then(response => {
       if (response && response.status === 200 && response.type === 'basic') {
         return caches.open(CACHE_NAME)

@@ -98,7 +98,8 @@
   let renderedDateKey = '';
   function syncToday() {
     if (!window.HomeRetention || !window.calculateLunarDate) return;
-    const now = new Date();
+    const clock = window.HomeEve;
+    const now = clock ? new Date(clock.midnight + clock.now()) : new Date();
     const dateKey = window.HomeRetention.getVietnamDateKey(now);
     if (dateKey === renderedDateKey) return;
     renderedDateKey = dateKey;
@@ -118,6 +119,7 @@
   }
   syncToday();
   setInterval(syncToday, 30000);
+  document.addEventListener('eve-midnight', syncToday);
 
   const wishTrigger = document.querySelector('.preview-quote');
   const wishShortcut = document.querySelector('[data-preview-wish-shortcut]');
@@ -135,7 +137,7 @@
   let currentWishImageUrl = null;
   let wishImageJob = 0;
   let wishImageModulePromise = null;
-  const tetStartTime = new Date('2027-02-06T00:00:00+07:00').getTime();
+  const tetStartTime = window.HomeEve?.midnight ?? Date.parse('2027-02-06T00:00:00+07:00');
 
   function wishUrl(id) {
     return 'https://saptet.vn/?loi-chuc=' + id;

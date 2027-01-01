@@ -62,8 +62,8 @@ test('homepage navigation falls back to its cached page while offline', async ()
   assert.deepEqual(result.writes, []);
 });
 
-test('both lunar URLs fetch a fresh daily page and cache it for offline visits', async () => {
-  for (const pathname of ['/lich-am-hom-nay', '/lich-am-hom-nay.html']) {
+test('lunar and New Year countdown pages refresh online and fall back offline', async () => {
+  for (const pathname of ['/lich-am-hom-nay', '/lich-am-hom-nay.html', '/giao-thua/', '/giao-thua/index.html']) {
     const online = await loadRequest({ online: true, pathname, cachedBody: 'yesterday', freshBody: 'today' });
     assert.equal(online.body, 'today');
     assert.equal(online.networkRequests, 1);
@@ -87,5 +87,16 @@ test('home stylesheets bypass an old precache after their versions change', asyn
     assert.equal(result.body, 'fixed layout');
     assert.equal(result.networkRequests, 1);
     assert.deepEqual(result.writes, [{ request: `https://saptet.vn${pathname}`, body: 'fixed layout' }]);
+  }
+});
+
+test('clock and stage get the new version and still fall back offline', async () => {
+  for (const pathname of ['/js/home-eve.js', '/js/home-retention.js?v=2027-eve', '/js/home-preview.js?v=2027-eve', '/js/eve/stage.js', '/css/home-eve.css']) {
+    const request = { pathname, mode: 'cors', destination: pathname.endsWith('css') ? 'style' : 'script' };
+    const online = await loadRequest({ ...request, online: true });
+    assert.equal(online.body, 'fixed hero');
+    assert.equal(online.writes.length, 1);
+    const offline = await loadRequest({ ...request, online: false });
+    assert.equal(offline.body, 'old hero');
   }
 });
