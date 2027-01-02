@@ -44,10 +44,14 @@ test('2027 lunar calendar has consistent searchable metadata and internal links'
   const title = $('title').text();
   const description = $('meta[name=description]').attr('content');
   const schema = JSON.parse($('script[type="application/ld+json"]').text());
-  assert.match(title, /^Lịch âm 2027/);
+  assert.match(title, /^Lịch Vạn Niên 2027/);
+  assert.match(title, /lịch âm dương/i);
   assert.match(description, /lịch âm 2027/i);
   assert.equal($('h1').length, 1);
-  assert.equal($('h1').text(), 'Lịch âm 2027');
+  assert.equal($('h1').text(), 'Lịch Vạn Niên 2027');
+  assert.equal(schema.about.name, $('h1').text());
+  assert.equal($('meta[property="og:url"]').attr('content'), schema.url);
+  assert.equal($('.calendar-links a[href="/lich-am-hom-nay"]').text(), 'Lịch âm hôm nay');
   assert.equal(schema.name, title);
   assert.equal(schema.description, description);
   assert.equal(schema.url, 'https://saptet.vn/lich-van-nien.html');
@@ -62,18 +66,25 @@ test('2027 lunar calendar has consistent searchable metadata and internal links'
   }
 });
 
-test('static table covers every first and fifteenth in 2027 and the last full moon of Đinh Mùi', () => {
-  const dates = $('#lich-am-2027 tbody time');
-  assert.equal(dates.length, 26);
-  dates.each((index, element) => {
-    const [year, month, day] = $(element).attr('datetime').split('-').map(Number);
-    const lunar = calculateLunarDate(new Date(year, month - 1, day));
-    assert.equal($(element).text(), [day, month, year].map(n => String(n).padStart(2, '0')).join('/'));
-    assert.equal(year, index === 25 ? 2028 : 2027);
-    assert.equal(lunar.year, index < 2 ? 2026 : 2027);
-    assert.equal(lunar.month, Math.floor(index / 2) || 12);
-    assert.equal(lunar.day, index % 2 === 0 ? 1 : 15);
-    assert.equal(lunar.isLeapMonth, false);
+test('each lunar month has selectable first, full moon and last dates in the static HTML', () => {
+  const rows = $('#lich-am-2027 tbody tr');
+  assert.equal(rows.length, 13);
+  rows.each((index, row) => {
+    const dates = $(row).find('button time');
+    const length = Number.parseInt($(row).find('th small').text(), 10);
+    assert.ok([29, 30].includes(length));
+    assert.equal(dates.length, 3);
+    dates.each((column, element) => {
+      const [year, month, day] = $(element).attr('datetime').split('-').map(Number);
+      const lunar = calculateLunarDate(new Date(year, month - 1, day));
+      assert.equal($(element).text(), [day, month, year].map(n => String(n).padStart(2, '0')).join('/'));
+      assert.equal(year, index === 12 && column > 0 ? 2028 : 2027);
+      assert.equal(lunar.year, index === 0 ? 2026 : 2027);
+      assert.equal(lunar.month, index || 12);
+      assert.equal(lunar.day, [1, 15, length][column]);
+      assert.equal(lunar.isLeapMonth, false);
+      if (column === 2) assert.equal(calculateLunarDate(new Date(year, month - 1, day + 1)).day, 1);
+    });
   });
 });
 
